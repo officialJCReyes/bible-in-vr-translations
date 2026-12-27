@@ -351,29 +351,44 @@ EN: Computer
 ES: Computadora
 NEW: 
 
-### web.how.computer.about
-EN: Look with the mouse, walk with the keyboard. Best for a class or a projector.
-ES: Mira con el ratón y camina con el teclado. Es lo mejor para una clase o un proyector.
+### web.how.computer.1.what
+EN: Look around
+ES: Mirar
 NEW: 
 
-### web.how.computer.1
-EN: Open biblevr.app in your browser and enter the tabernacle.
-ES: Abre biblevr.app/es en el navegador y entra al tabernáculo.
+### web.how.computer.1.how
+EN: Click the picture, then move the mouse. Esc lets go of it.
+ES: Haz clic en la imagen y mueve el ratón. Esc lo suelta.
 NEW: 
 
-### web.how.computer.2
-EN: Click the picture once, then move the mouse to look around. Press Esc to free the mouse.
-ES: Haz clic una vez en la imagen y mueve el ratón para mirar. Pulsa Esc para soltar el ratón.
+### web.how.computer.2.what
+EN: Walk
+ES: Caminar
 NEW: 
 
-### web.how.computer.3
-EN: Walk with W A S D and turn with Q and E. Hold Shift to go faster.
-ES: Camina con W A S D y gira con Q y E. Mantén Mayús para ir más rápido.
+### web.how.computer.2.how
+EN: W A S D, with Shift to go faster
+ES: W A S D, con Mayús para ir más rápido
 NEW: 
 
-### web.how.computer.4
-EN: Click a gold ring, or open Stops, to go straight to a place.
-ES: Haz clic en un anillo dorado, o abre Paradas, para ir directo a un lugar.
+### web.how.computer.3.what
+EN: Turn
+ES: Girar
+NEW: 
+
+### web.how.computer.3.how
+EN: Q and E
+ES: Q y E
+NEW: 
+
+### web.how.computer.4.what
+EN: Go straight to a place
+ES: Ir directo a un lugar
+NEW: 
+
+### web.how.computer.4.how
+EN: Click a gold ring, or open Stops
+ES: Haz clic en un anillo dorado, o abre Paradas
 NEW: 
 
 ### web.how.phone.name
@@ -381,24 +396,19 @@ EN: Phone
 ES: Teléfono
 NEW: 
 
-### web.how.phone.about
-EN: Two thumbs are enough: one to walk, one to look.
-ES: Bastan dos pulgares: uno para caminar y otro para mirar.
+### web.how.phone.1.how
+EN: Drag on the left half of the screen
+ES: Arrastra en la mitad izquierda de la pantalla
 NEW: 
 
-### web.how.phone.2
-EN: Drag on the left half of the screen to walk.
-ES: Arrastra en la mitad izquierda de la pantalla para caminar.
+### web.how.phone.2.how
+EN: Drag on the right half
+ES: Arrastra en la mitad derecha
 NEW: 
 
-### web.how.phone.3
-EN: Drag on the right half to look around.
-ES: Arrastra en la mitad derecha para mirar alrededor.
-NEW: 
-
-### web.how.phone.4
-EN: Tap a gold ring, or open Stops, to go straight to a place.
-ES: Toca un anillo dorado, o abre Paradas, para ir directo a un lugar.
+### web.how.phone.3.how
+EN: Tap a gold ring, or open Stops
+ES: Toca un anillo dorado, o abre Paradas
 NEW: 
 
 ### web.how.quest.name
@@ -406,29 +416,34 @@ EN: Quest headset
 ES: Visor Quest
 NEW: 
 
-### web.how.quest.about
-EN: You stand in the place itself, at its real size.
-ES: Estás en el lugar mismo, a su tamaño real.
+### web.how.quest.1.what
+EN: Enter
+ES: Entrar
 NEW: 
 
-### web.how.quest.1
-EN: Put on the headset and open its Browser app.
-ES: Ponte el visor y abre su aplicación Browser.
+### web.how.quest.1.how
+EN: Open biblevr.app in the headset’s browser, enter the tabernacle and press Enter VR
+ES: Abre biblevr.app/es en el navegador del visor, entra al tabernáculo y pulsa Entrar en VR
 NEW: 
 
-### web.how.quest.2
-EN: Go to biblevr.app and enter the tabernacle.
-ES: Entra a biblevr.app/es y entra al tabernáculo.
+### web.how.quest.2.what
+EN: Begin
+ES: Empezar
 NEW: 
 
-### web.how.quest.3
-EN: Press Enter VR.
-ES: Pulsa Entrar en VR.
+### web.how.quest.2.how
+EN: Point at the guide and pull the trigger
+ES: Apunta al guía y aprieta el gatillo
 NEW: 
 
-### web.how.quest.4
-EN: Point at the guide and pull the trigger to begin.
-ES: Apunta al guía y aprieta el gatillo para empezar.
+### web.how.quest.3.how
+EN: Left stick
+ES: Palanca izquierda
+NEW: 
+
+### web.how.quest.4.how
+EN: Right stick
+ES: Palanca derecha
 NEW: 
 
 ==================================================
