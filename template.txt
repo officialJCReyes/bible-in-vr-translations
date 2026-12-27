@@ -1,0 +1,1937 @@
+Language: 
+Language in English: 
+Translator (name for the credits, or "no name"): 
+Checked by (a second speaker; leave empty until someone has): 
+Bible used for verses (name and year): 
+
+How to fill this in: write your translation after each NEW: and change nothing else.
+EN is the English text, ES the Spanish one. NOTE tells you where the text appears.
+Leave NEW: empty where you are not sure. An unfinished file is welcome.
+The guide is README.md, or README.es.md in Spanish.
+
+==================================================
+PART 1. The website
+biblevr.app, the page people see first.
+==================================================
+
+### web.name
+EN: The Bible in VR
+ES: La Biblia en VR
+NEW: 
+
+### web.skip
+EN: Skip to the content
+ES: Ir al contenido
+NEW: 
+
+### web.menu
+EN: Menu
+ES: Menú
+NEW: 
+
+### web.scenes
+EN: Scenes
+ES: Escenas
+NEW: 
+
+### web.how
+EN: How to view
+ES: Cómo verla
+NEW: 
+
+### web.teach
+EN: For teaching
+ES: Para enseñar
+NEW: 
+
+### web.about
+EN: About
+ES: Quién la hace
+NEW: 
+
+### web.enterTab
+EN: Enter the tabernacle
+ES: Entrar al tabernáculo
+NEW: 
+
+### web.tab
+EN: The tabernacle
+ES: El tabernáculo
+NEW: 
+
+### web.tabRef
+EN: Exodus 25–30
+ES: Éxodo 25–30
+NEW: 
+
+### web.terms
+EN: Terms
+ES: Términos
+NEW: 
+
+### web.privacy
+EN: Privacy
+ES: Privacidad
+NEW: 
+
+### web.soon
+EN: Coming soon
+ES: Próximamente
+NEW: 
+
+### web.beta
+EN: Beta
+ES: Beta
+NEW: 
+
+### web.betaP
+EN: This is an early version, and some things will still change.
+ES: Esta es una primera versión y algunas cosas todavía van a cambiar.
+NEW: 
+
+### web.scenesH
+EN: Choose a place to enter
+ES: Elige un lugar para entrar
+NEW: 
+
+### web.all
+EN: All scenes
+ES: Todas las escenas
+NEW: 
+
+### web.waitP
+EN: This place is in preparation. It will open here when it is ready.
+ES: Este lugar está en preparación. Se abrirá aquí cuando esté listo.
+NEW: 
+
+### web.scenesP
+EN: The tabernacle is open now. The others will open here as each one is ready.
+ES: El tabernáculo ya está abierto. Los demás se abrirán aquí a medida que estén listos.
+NEW: 
+
+### web.teachH
+EN: Read the verse, then look at it
+ES: Lee el versículo y luego míralo
+NEW: 
+
+### web.teachP
+EN: Each object has a card with its Bible passage. Where the Bible gives no size or shape, the card says that what you see is a reconstruction.
+ES: Cada objeto tiene una tarjeta con su pasaje bíblico. Donde la Biblia no da la medida ni la forma, la tarjeta dice que lo que ves es una reconstrucción.
+NEW: 
+
+### web.teachQ
+EN: In a class, open a scene on the computer that feeds your screen or projector and walk through it together. A phone works for a small group.
+ES: En una clase, abre una escena en la computadora conectada a la pantalla o al proyector y recórranla juntos. Para un grupo pequeño basta un teléfono.
+NEW: 
+
+### web.version
+EN: King James Version
+ES: Reina-Valera 1909
+NEW: 
+
+### web.howH
+EN: Use what you already have
+ES: Usa lo que ya tienes
+NEW: 
+
+### web.aboutH
+EN: Who makes this
+ES: Quién hace esto
+NEW: 
+
+### web.aboutP
+EN: I am Jancarlos Reyes, and I am a Seventh-day Adventist. I build these places so that people can see what is being taught, in a class, in a sermon or at home.
+ES: Soy Jancarlos Reyes y soy adventista del séptimo día. Construyo estos lugares para que las personas puedan ver lo que se enseña, en una clase, en un sermón o en casa.
+NEW: 
+
+### web.aboutQ
+EN: If you find a mistake, or there is a place you would like to stand in, write to me.
+ES: Si encuentras un error, o hay un lugar en el que te gustaría estar, escríbeme.
+NEW: 
+
+### web.trP
+EN: Do you speak another language? You can help translate this site.
+ES: ¿Hablas otro idioma? Puedes ayudar a traducir este sitio.
+NEW: 
+
+### web.trGuide
+EN: How to help translate
+ES: Cómo ayudar a traducir
+NEW: 
+
+### web.trFoot
+EN: Translate
+ES: Traducir
+NEW: 
+
+### web.trForm
+EN: Write to me with the form and tell me which language.
+ES: Escríbeme con el formulario y dime qué idioma.
+NEW: 
+
+### web.fName
+EN: Your name
+ES: Tu nombre
+NEW: 
+
+### web.fEmail
+EN: Your email
+ES: Tu correo electrónico
+NEW: 
+
+### web.fText
+EN: Message
+ES: Mensaje
+NEW: 
+
+### web.fSend
+EN: Send message
+ES: Enviar mensaje
+NEW: 
+
+### web.fBusy
+EN: Sending
+ES: Enviando
+NEW: 
+
+### web.fDone
+EN: Thank you. Your message was sent.
+ES: Gracias. Tu mensaje fue enviado.
+NEW: 
+
+### web.fFields
+EN: Please fill in your name, a valid email address and a message.
+ES: Escribe tu nombre, un correo electrónico válido y un mensaje.
+NEW: 
+
+### web.fCheck
+EN: The spam check is not finished. Wait a moment and press Send again.
+ES: La verificación contra spam no ha terminado. Espera un momento y vuelve a enviar.
+NEW: 
+
+### web.fLoad
+EN: The spam check could not load. Check your connection and reload the page.
+ES: La verificación contra spam no se pudo cargar. Revisa tu conexión y vuelve a cargar la página.
+NEW: 
+
+### web.fFail
+EN: The message was not sent. What you wrote is still here, so please try again.
+ES: El mensaje no se envió. Lo que escribiste sigue aquí, así que inténtalo de nuevo.
+NEW: 
+
+### web.dizzy
+EN: New to VR? Start sitting down. If smooth turning makes you dizzy, press the turning button and choose steps.
+ES: ¿Primera vez en VR? Empieza en una silla. Si el giro suave te marea, pulsa el botón de giro y elige por pasos.
+NEW: 
+
+### web.bScroll
+EN: Scroll to go in
+ES: Desliza para entrar
+NEW: 
+
+### web.bInside
+EN: Step inside
+ES: Entra tú mismo
+NEW: 
+
+### web.bLoad
+EN: Loading the tabernacle
+ES: Cargando el tabernáculo
+NEW: 
+
+### web.bTab
+EN: Walk through the tabernacle of Exodus at full size, from the gate to the ark.
+ES: Recorre el tabernáculo de Éxodo a tamaño real, desde la puerta hasta el arca.
+NEW: 
+
+### web.bNight
+EN: See it by day, or by night in the light of the lampstand and the fire on the altar. Open the ark, and pick up what is inside.
+ES: Míralo de día, o de noche a la luz del candelabro y del fuego del altar. Abre el arca y toma lo que hay dentro.
+NEW: 
+
+### web.walk.1.title
+EN: The gate
+ES: La puerta
+NEW: 
+
+### web.walk.1.text
+EN: The court has one gate, on the east side. Its curtain is blue, purple and scarlet, and 20 cubits wide, about 9 metres.
+ES: El atrio tiene una sola puerta, al oriente. Su cortina es azul, púrpura y carmesí, y mide 20 codos de ancho, unos 9 metros.
+NEW: 
+
+### web.walk.2.title
+EN: The altar
+ES: El altar
+NEW: 
+
+### web.walk.2.text
+EN: The first thing you reach is the altar of burnt offering. It is 5 cubits on each side and 3 high, with a horn on every corner.
+ES: Lo primero que encuentras es el altar del holocausto. Mide 5 codos por lado y 3 de alto, con un cuerno en cada esquina.
+NEW: 
+
+### web.walk.3.title
+EN: The laver
+ES: La fuente
+NEW: 
+
+### web.walk.3.text
+EN: The priests washed their hands and feet here before going in. The Bible gives no size for it, so its shape here is a reconstruction.
+ES: Aquí los sacerdotes se lavaban las manos y los pies antes de entrar. La Biblia no da su medida, así que su forma es una reconstrucción.
+NEW: 
+
+### web.walk.4.title
+EN: The Holy Place
+ES: El Lugar Santo
+NEW: 
+
+### web.walk.4.text
+EN: The lampstand is on your left and the table of bread on your right. The altar of incense stands ahead, before the veil.
+ES: El candelabro está a tu izquierda y la mesa de los panes a tu derecha. Al frente, delante del velo, está el altar del incienso.
+NEW: 
+
+### web.walk.5.title
+EN: The ark
+ES: El arca
+NEW: 
+
+### web.walk.5.text
+EN: Behind the veil is the ark, with two cherubim of gold on its cover. It is 2½ cubits long, and 1½ wide and high.
+ES: Detrás del velo está el arca, con dos querubines de oro sobre su cubierta. Mide 2½ codos de largo, y 1½ de ancho y de alto.
+NEW: 
+
+### web.scene.statue
+NOTE: name of a scene that is coming
+EN: The statue in Nebuchadnezzar’s dream
+ES: La estatua del sueño de Nabucodonosor
+NEW: 
+
+### web.scene.noah
+NOTE: name of a scene that is coming
+EN: Noah’s ark
+ES: El arca de Noé
+NEW: 
+
+### web.scene.cross
+NOTE: name of a scene that is coming
+EN: The cross and the empty tomb
+ES: La cruz y la tumba vacía
+NEW: 
+
+### web.scene.nativity
+NOTE: name of a scene that is coming
+EN: The Nativity
+ES: El nacimiento de Jesús
+NEW: 
+
+### web.verse.altar.text
+NOTE: BIBLE VERSE: copy it from your Bible, do not translate it
+EN: And thou shalt make the horns of it upon the four corners thereof: his horns shall be of the same: and thou shalt overlay it with brass.
+ES: Y harás sus cuernos á sus cuatro esquinas; los cuernos serán de lo mismo; y lo cubrirás de metal.
+NEW: 
+
+### web.verse.lamp.name
+EN: The lampstand
+ES: El candelabro
+NEW: 
+
+### web.verse.lamp.text
+NOTE: BIBLE VERSE: copy it from your Bible, do not translate it
+EN: And thou shalt make a candlestick of pure gold: of beaten work shall the candlestick be made: his shaft, and his branches, his bowls, his knops, and his flowers, shall be of the same.
+ES: Harás además un candelero de oro puro; labrado á martillo se hará el candelero: su pie, y su caña, sus copas, sus manzanas, y sus flores, serán de lo mismo.
+NEW: 
+
+### web.verse.ark.text
+NOTE: BIBLE VERSE: copy it from your Bible, do not translate it
+EN: And thou shalt make two cherubims of gold, of beaten work shalt thou make them, in the two ends of the mercy seat.
+ES: Harás también dos querubines de oro, labrados á martillo los harás, en los dos cabos de la cubierta.
+NEW: 
+
+### web.how.computer.name
+EN: Computer
+ES: Computadora
+NEW: 
+
+### web.how.computer.about
+EN: Look with the mouse, walk with the keyboard. Best for a class or a projector.
+ES: Mira con el ratón y camina con el teclado. Es lo mejor para una clase o un proyector.
+NEW: 
+
+### web.how.computer.1
+EN: Open biblevr.app in your browser and enter the tabernacle.
+ES: Abre biblevr.app/es en el navegador y entra al tabernáculo.
+NEW: 
+
+### web.how.computer.2
+EN: Click the picture once, then move the mouse to look around. Press Esc to free the mouse.
+ES: Haz clic una vez en la imagen y mueve el ratón para mirar. Pulsa Esc para soltar el ratón.
+NEW: 
+
+### web.how.computer.3
+EN: Walk with W A S D and turn with Q and E. Hold Shift to go faster.
+ES: Camina con W A S D y gira con Q y E. Mantén Mayús para ir más rápido.
+NEW: 
+
+### web.how.computer.4
+EN: Click a gold ring, or open Stops, to go straight to a place.
+ES: Haz clic en un anillo dorado, o abre Paradas, para ir directo a un lugar.
+NEW: 
+
+### web.how.phone.name
+EN: Phone
+ES: Teléfono
+NEW: 
+
+### web.how.phone.about
+EN: Two thumbs are enough: one to walk, one to look.
+ES: Bastan dos pulgares: uno para caminar y otro para mirar.
+NEW: 
+
+### web.how.phone.2
+EN: Drag on the left half of the screen to walk.
+ES: Arrastra en la mitad izquierda de la pantalla para caminar.
+NEW: 
+
+### web.how.phone.3
+EN: Drag on the right half to look around.
+ES: Arrastra en la mitad derecha para mirar alrededor.
+NEW: 
+
+### web.how.phone.4
+EN: Tap a gold ring, or open Stops, to go straight to a place.
+ES: Toca un anillo dorado, o abre Paradas, para ir directo a un lugar.
+NEW: 
+
+### web.how.quest.name
+EN: Quest headset
+ES: Visor Quest
+NEW: 
+
+### web.how.quest.about
+EN: You stand in the place itself, at its real size.
+ES: Estás en el lugar mismo, a su tamaño real.
+NEW: 
+
+### web.how.quest.1
+EN: Put on the headset and open its Browser app.
+ES: Ponte el visor y abre su aplicación Browser.
+NEW: 
+
+### web.how.quest.2
+EN: Go to biblevr.app and enter the tabernacle.
+ES: Entra a biblevr.app/es y entra al tabernáculo.
+NEW: 
+
+### web.how.quest.3
+EN: Press Enter VR.
+ES: Pulsa Entrar en VR.
+NEW: 
+
+### web.how.quest.4
+EN: Point at the guide and pull the trigger to begin.
+ES: Apunta al guía y aprieta el gatillo para empezar.
+NEW: 
+
+==================================================
+PART 2. Buttons and messages in the walkthrough
+Keep the buttons short: they have to fit on a phone. Letters such as W A S D, Q, E, N and Esc are keys; leave them as they are.
+==================================================
+
+### app.move
+EN: How to move
+ES: Cómo moverse
+NEW: 
+
+### app.pc.1
+EN: Click the view once, then move the mouse to look around. Press Esc to free the mouse
+ES: Haz clic una vez en la vista y mueve el ratón para mirar alrededor. Pulsa Esc para soltar el ratón
+NEW: 
+
+### app.pc.2
+EN: Turn with Q and E, walk with W A S D, and hold Shift to go faster
+ES: Gira con Q y E, camina con W A S D, y mantén Mayús para ir más rápido
+NEW: 
+
+### app.pc.3
+EN: Click a gold ring, or open Stops, to go straight to a place
+ES: Haz clic en un anillo dorado, o abre Paradas, para ir directo a un lugar
+NEW: 
+
+### app.pc.4
+EN: Click the high priest to hear him. The mouse then comes free for the card: click its buttons, or press Space to pause and N for the next stop
+ES: Haz clic en el sumo sacerdote para escucharlo. El ratón queda libre para la tarjeta: usa sus botones, o pulsa Espacio para la pausa y N para la siguiente parada
+NEW: 
+
+### app.ph.1
+EN: Drag on the left half of the screen to walk
+ES: Arrastra en la mitad izquierda de la pantalla para caminar
+NEW: 
+
+### app.ph.2
+EN: Drag on the right half to look around
+ES: Arrastra en la mitad derecha para mirar alrededor
+NEW: 
+
+### app.ph.3
+EN: Tap a gold ring, or open Stops, to go straight to a place
+ES: Toca un anillo dorado, o abre Paradas, para ir directo a un lugar
+NEW: 
+
+### app.ph.4
+EN: Tap the high priest to hear him, and at each stop to learn about it
+ES: Toca al sumo sacerdote para escucharlo y, en cada parada, para saber más de ella
+NEW: 
+
+### app.talk
+EN: Talk to me
+ES: Habla conmigo
+NEW: 
+
+### app.nextTo
+NOTE: something follows this, such as the name of a place or a number
+EN: Next:
+ES: Siguiente:
+NEW: 
+
+### app.how.vr
+EN: Point at me and pull the trigger
+ES: Apúntame y aprieta el gatillo
+NEW: 
+
+### app.how.ph
+EN: Tap me
+ES: Tócame
+NEW: 
+
+### app.how.pc
+EN: Click me
+ES: Haz clic en mí
+NEW: 
+
+### app.smooth
+EN: Turning: smooth
+ES: Giro: suave
+NEW: 
+
+### app.snap
+EN: Turning: steps
+ES: Giro: por pasos
+NEW: 
+
+### app.toNight
+EN: Night
+ES: Noche
+NEW: 
+
+### app.toDay
+EN: Day
+ES: Día
+NEW: 
+
+### app.hour
+EN: Time of day
+ES: Hora del día
+NEW: 
+
+### app.settings
+EN: Settings
+ES: Ajustes
+NEW: 
+
+### app.high
+EN: Picture: high
+ES: Imagen: alta
+NEW: 
+
+### app.standard
+EN: Picture: standard
+ES: Imagen: estándar
+NEW: 
+
+### app.people
+NOTE: something follows this, such as the name of a place or a number
+EN: Priests:
+ES: Sacerdotes:
+NEW: 
+
+### app.sound.normal
+EN: Ambience: normal
+ES: Ambiente: normal
+NEW: 
+
+### app.sound.low
+EN: Ambience: low
+ES: Ambiente: bajo
+NEW: 
+
+### app.sound.off
+EN: Ambience: off
+ES: Ambiente: apagado
+NEW: 
+
+### app.subs.1
+EN: Subtitles: off
+ES: Subtítulos: no
+NEW: 
+
+### app.subs.2
+EN: Subtitles: on
+ES: Subtítulos: sí
+NEW: 
+
+### app.enter
+EN: Start walking
+ES: Empezar
+NEW: 
+
+### app.stops
+EN: Stops
+ES: Paradas
+NEW: 
+
+### app.vr
+EN: Enter VR
+ES: Entrar en VR
+NEW: 
+
+### app.close
+EN: Close
+ES: Cerrar
+NEW: 
+
+### app.fold
+EN: Minimize
+ES: Minimizar
+NEW: 
+
+### app.unfold
+EN: Show more
+ES: Mostrar más
+NEW: 
+
+### app.mini
+EN: Shrink to one button
+ES: Reducir a un botón
+NEW: 
+
+### app.maxi
+EN: Show the buttons
+ES: Mostrar los botones
+NEW: 
+
+### app.tapItem
+EN: Tap an item to pick it up
+ES: Toca un objeto para tomarlo
+NEW: 
+
+### app.skip
+NOTE: something follows this, such as the name of a place or a number
+EN: Go there now:
+ES: Ir ya:
+NEW: 
+
+### app.now
+EN: Go there now
+ES: Ir ya
+NEW: 
+
+### app.halt
+EN: Stop here
+ES: Quedarme aquí
+NEW: 
+
+### app.toward
+NOTE: something follows this, such as the name of a place or a number
+EN: Walking to:
+ES: Caminando hacia:
+NEW: 
+
+### app.prev
+EN: Previous
+ES: Anterior
+NEW: 
+
+### app.next
+EN: Next stop
+ES: Siguiente
+NEW: 
+
+### app.play
+EN: Listen
+ES: Escuchar
+NEW: 
+
+### app.pause
+EN: Pause
+ES: Pausa
+NEW: 
+
+### app.again
+EN: Back to the start
+ES: Volver al inicio
+NEW: 
+
+### app.read
+NOTE: something follows this, such as the name of a place or a number
+EN: Listen:
+ES: Escuchar:
+NEW: 
+
+### app.kindle
+EN: Light the fire
+ES: Encender el fuego
+NEW: 
+
+### app.choose
+EN: Choose a lamb
+ES: Escoge un cordero
+NEW: 
+
+### app.nearest
+EN: Take the nearest
+ES: El más cercano
+NEW: 
+
+### app.bring
+EN: Lead it to the altar
+ES: Llévalo al altar
+NEW: 
+
+### app.lay
+EN: Lay your hand on it
+ES: Pon tu mano sobre él
+NEW: 
+
+### app.give
+EN: Hand over the lamb
+ES: Entrega el cordero
+NEW: 
+
+### app.tapLamb
+EN: Tap the lamb you want to bring
+ES: Toca el cordero que quieras traer
+NEW: 
+
+### app.clickLamb
+EN: Click the lamb you want to bring
+ES: Haz clic en el cordero que quieras traer
+NEW: 
+
+### app.lift
+EN: Open the ark
+ES: Abrir el arca
+NEW: 
+
+### app.lower
+EN: Close the ark
+ES: Cerrar el arca
+NEW: 
+
+### app.back
+EN: Put it back
+ES: Devolver a su lugar
+NEW: 
+
+### app.pick
+EN: Pick up
+ES: Tomar
+NEW: 
+
+### app.items.tablets
+EN: Tablets
+ES: Tablas
+NEW: 
+
+### app.items.jar
+EN: Jar of manna
+ES: Urna del maná
+NEW: 
+
+### app.items.rod
+EN: Aaron’s rod
+ES: Vara de Aarón
+NEW: 
+
+### app.turnIt
+EN: Drag to turn it.
+ES: Arrastra para girar.
+NEW: 
+
+### app.byMouse
+EN: Look: mouse
+ES: Mirar: ratón
+NEW: 
+
+### app.byDrag
+EN: Look: drag
+ES: Mirar: arrastrar
+NEW: 
+
+### app.grab
+EN: Click the view to look with the mouse
+ES: Haz clic en la vista para mirar con el ratón
+NEW: 
+
+### app.free
+EN: Press Esc to free the mouse
+ES: Pulsa Esc para soltar el ratón
+NEW: 
+
+### app.cursor
+EN: Press Esc to use the card with the mouse
+ES: Pulsa Esc para usar la tarjeta con el ratón
+NEW: 
+
+### app.raise
+EN: Watch the tabernacle go up
+ES: Mira levantar el tabernáculo
+NEW: 
+
+### app.ahead
+EN: Next step
+ES: Siguiente paso
+NEW: 
+
+### app.replay
+EN: Watch again
+ES: Ver otra vez
+NEW: 
+
+### app.resume
+EN: Continue
+ES: Continuar
+NEW: 
+
+### app.tribes
+EN: Meet the tribes
+ES: Conoce las tribus
+NEW: 
+
+### app.nextTribe
+EN: Next tribe
+ES: Siguiente tribu
+NEW: 
+
+### app.visit
+EN: Go to their camp
+ES: Ir a su campamento
+NEW: 
+
+### app.leave
+EN: Back to the lookout
+ES: Volver al mirador
+NEW: 
+
+### app.about
+NOTE: something follows this, such as the name of a place or a number
+EN: About:
+ES: Sobre:
+NEW: 
+
+### app.compass.1
+EN: Compass: off
+ES: Brújula: no
+NEW: 
+
+### app.compass.2
+EN: Compass: on
+ES: Brújula: sí
+NEW: 
+
+### app.faces
+NOTE: something follows this, such as the name of a place or a number
+EN: You are facing
+ES: Miras hacia el
+NEW: 
+
+### app.tapTribe
+EN: Tap a tribe’s name in the view to read about it.
+ES: Toca el nombre de una tribu en la vista para saber de ella.
+NEW: 
+
+### app.clickTribe
+EN: Click a tribe’s name in the view to read about it.
+ES: Haz clic en el nombre de una tribu en la vista para saber de ella.
+NEW: 
+
+### app.err
+EN: The model did not load. Check that the server is still running, then reload this page.
+ES: El modelo no se cargó. Comprueba que el servidor siga activo y vuelve a cargar la página.
+NEW: 
+
+### app.measure.1
+EN: 30 cubits
+ES: 30 codos
+NEW: 
+
+### app.measure.2
+EN: 10 cubits
+ES: 10 codos
+NEW: 
+
+### app.compassLetter.1
+NOTE: letter on the compass
+EN: N
+ES: N
+NEW: 
+
+### app.compassLetter.2
+NOTE: letter on the compass
+EN: E
+ES: E
+NEW: 
+
+### app.compassLetter.3
+NOTE: letter on the compass
+EN: S
+ES: S
+NEW: 
+
+### app.compassLetter.4
+NOTE: letter on the compass
+EN: W
+ES: O
+NEW: 
+
+### app.direction.1
+NOTE: comes after “You are facing”
+EN: north
+ES: norte
+NEW: 
+
+### app.direction.2
+NOTE: comes after “You are facing”
+EN: northeast
+ES: noreste
+NEW: 
+
+### app.direction.3
+NOTE: comes after “You are facing”
+EN: east
+ES: este
+NEW: 
+
+### app.direction.4
+NOTE: comes after “You are facing”
+EN: southeast
+ES: sureste
+NEW: 
+
+### app.direction.5
+NOTE: comes after “You are facing”
+EN: south
+ES: sur
+NEW: 
+
+### app.direction.6
+NOTE: comes after “You are facing”
+EN: southwest
+ES: suroeste
+NEW: 
+
+### app.direction.7
+NOTE: comes after “You are facing”
+EN: west
+ES: oeste
+NEW: 
+
+### app.direction.8
+NOTE: comes after “You are facing”
+EN: northwest
+ES: noroeste
+NEW: 
+
+==================================================
+PART 3. Names
+Write them the way your Bible does.
+==================================================
+
+### name.eleazar
+EN: Eleazar
+ES: Eleazar
+NEW: 
+
+### name.ithamar
+EN: Ithamar
+ES: Itamar
+NEW: 
+
+### name.phinehas
+EN: Phinehas
+ES: Finees
+NEW: 
+
+### name.judah
+NOTE: tribe of Israel
+EN: Judah
+ES: Judá
+NEW: 
+
+### name.issachar
+NOTE: tribe of Israel
+EN: Issachar
+ES: Isacar
+NEW: 
+
+### name.zebulun
+NOTE: tribe of Israel
+EN: Zebulun
+ES: Zabulón
+NEW: 
+
+### name.reuben
+NOTE: tribe of Israel
+EN: Reuben
+ES: Rubén
+NEW: 
+
+### name.simeon
+NOTE: tribe of Israel
+EN: Simeon
+ES: Simeón
+NEW: 
+
+### name.gad
+NOTE: tribe of Israel
+EN: Gad
+ES: Gad
+NEW: 
+
+### name.ephraim
+NOTE: tribe of Israel
+EN: Ephraim
+ES: Efraín
+NEW: 
+
+### name.manasseh
+NOTE: tribe of Israel
+EN: Manasseh
+ES: Manasés
+NEW: 
+
+### name.benjamin
+NOTE: tribe of Israel
+EN: Benjamin
+ES: Benjamín
+NEW: 
+
+### name.dan
+NOTE: tribe of Israel
+EN: Dan
+ES: Dan
+NEW: 
+
+### name.asher
+NOTE: tribe of Israel
+EN: Asher
+ES: Aser
+NEW: 
+
+### name.naphtali
+NOTE: tribe of Israel
+EN: Naphtali
+ES: Neftalí
+NEW: 
+
+### name.levi
+NOTE: tribe of Israel
+EN: Levi
+ES: Leví
+NEW: 
+
+### book.chronicles
+NOTE: book of the Bible
+EN: Chronicles
+ES: Crónicas
+NEW: 
+
+### book.daniel
+NOTE: book of the Bible
+EN: Daniel
+ES: Daniel
+NEW: 
+
+### book.deuteronomy
+NOTE: book of the Bible
+EN: Deuteronomy
+ES: Deuteronomio
+NEW: 
+
+### book.exodus
+NOTE: book of the Bible
+EN: Exodus
+ES: Éxodo
+NEW: 
+
+### book.genesis
+NOTE: book of the Bible
+EN: Genesis
+ES: Génesis
+NEW: 
+
+### book.hebrews
+NOTE: book of the Bible
+EN: Hebrews
+ES: Hebreos
+NEW: 
+
+### book.john
+NOTE: book of the Bible
+EN: John
+ES: Juan
+NEW: 
+
+### book.joshua
+NOTE: book of the Bible
+EN: Joshua
+ES: Josué
+NEW: 
+
+### book.judges
+NOTE: book of the Bible
+EN: Judges
+ES: Jueces
+NEW: 
+
+### book.kings
+NOTE: book of the Bible
+EN: Kings
+ES: Reyes
+NEW: 
+
+### book.leviticus
+NOTE: book of the Bible
+EN: Leviticus
+ES: Levítico
+NEW: 
+
+### book.luke
+NOTE: book of the Bible
+EN: Luke
+ES: Lucas
+NEW: 
+
+### book.malachi
+NOTE: book of the Bible
+EN: Malachi
+ES: Malaquías
+NEW: 
+
+### book.matthew
+NOTE: book of the Bible
+EN: Matthew
+ES: Mateo
+NEW: 
+
+### book.numbers
+NOTE: book of the Bible
+EN: Numbers
+ES: Números
+NEW: 
+
+### book.philippians
+NOTE: book of the Bible
+EN: Philippians
+ES: Filipenses
+NEW: 
+
+### book.samuel
+NOTE: book of the Bible
+EN: Samuel
+ES: Samuel
+NEW: 
+
+==================================================
+PART 4. The visit with Eleazar
+What the priests say, and the notes on the cards. Eleazar speaks to one visitor, in the first person. Keep the sentences in the same order, so that the subtitles can follow the voice.
+==================================================
+
+### visit.intro.title
+NOTE: title of the card
+EN: Eleazar, son of Aaron
+ES: Eleazar, hijo de Aarón
+NEW: 
+
+### visit.intro.text
+NOTE: spoken, shown as subtitles
+EN: Peace be with you. I am Eleazar, son of Aaron. When Israel moved through the wilderness, I was responsible for the lamp oil, the incense, the daily offering and the whole tabernacle. My father died on Mount Hor. There Moses took off my father’s garments and put them on me, and I served as high priest after him. Later, with Joshua, I divided the land among the tribes. Come, and I will show you the place I was given to guard.
+ES: La paz sea contigo. Soy Eleazar, hijo de Aarón. Cuando Israel avanzaba por el desierto, yo estaba a cargo del aceite de las lámparas, del incienso, de la ofrenda diaria y de todo el tabernáculo. Mi padre murió en el monte Hor. Allí Moisés le quitó sus vestiduras y me las puso a mí, y serví como sumo sacerdote después de él. Más tarde, junto a Josué, repartí la tierra entre las tribus. Ven, te mostraré el lugar que me encargaron cuidar.
+NEW: 
+
+### visit.hill.title
+NOTE: title of the card
+EN: The camp of Israel
+ES: El campamento de Israel
+NEW: 
+
+### visit.hill.text
+NOTE: spoken, shown as subtitles
+EN: Look at the whole camp, with the tabernacle at its center. Three tribes camp on each side: Judah leads on the east, Reuben on the south, Ephraim on the west and Dan on the north. The Levites camp close around the court, and I was set over their leaders. Moses and our family camp in front of the gate, on the east. When Moses and my father counted the men who could go to war, there were 603,550. Wherever we stopped, every tribe knew its place.
+ES: Mira todo el campamento, con el tabernáculo en el centro. Tres tribus acampan a cada lado: Judá encabeza el este, Rubén el sur, Efraín el oeste y Dan el norte. Los levitas acampan alrededor del atrio, y a mí me pusieron sobre sus jefes. Moisés y nuestra familia acampamos frente a la puerta, al este. Cuando Moisés y mi padre contaron a los hombres que podían ir a la guerra, eran 603.550. Dondequiera que nos deteníamos, cada tribu conocía su lugar.
+NEW: 
+
+### visit.hill.note
+NOTE: small note under the text
+EN: One tent here stands for about a hundred men, so the real camp was far larger. The 125 meters between the tribes and the tent are our choice, and so is this hill. The banner colors come from a later Jewish tradition.
+ES: Aquí cada tienda representa a unos cien hombres, así que el campamento real era mucho más grande. Los 125 metros entre las tribus y la tienda son decisión nuestra, igual que esta colina. Los colores de los estandartes vienen de una tradición judía posterior.
+NEW: 
+
+### visit.cloud.title
+NOTE: title of the card
+EN: The pillar of cloud and fire
+ES: La columna de nube y de fuego
+NEW: 
+
+### visit.cloud.text
+NOTE: spoken, shown as subtitles
+EN: When the tabernacle was finished, the cloud covered it, and the glory of the Lord filled it. Not even Moses could go in. By day the cloud rested on the tabernacle, and by night there was fire in it, where all Israel could see. When the cloud rose, we packed the camp and followed. When it stayed, we stayed. It had gone before us since we left Egypt, and it gave us light in the night.
+ES: Cuando el tabernáculo quedó terminado, la nube lo cubrió, y la gloria de Jehová lo llenó. Ni siquiera Moisés podía entrar. De día la nube reposaba sobre el tabernáculo, y de noche había fuego en ella, a la vista de todo Israel. Cuando la nube se alzaba, recogíamos el campamento y la seguíamos. Cuando se quedaba, nos quedábamos. Iba delante de nosotros desde que salimos de Egipto, y de noche nos daba luz.
+NEW: 
+
+### visit.cloud.note
+NOTE: small note under the text
+EN: Exodus gives no size or exact shape, so the pillar you see is our choice. Switch between day and night to see both.
+ES: Éxodo no da su tamaño ni su forma exacta, así que la columna que ves es decisión nuestra. Cambia entre el día y la noche para ver las dos.
+NEW: 
+
+### visit.gate.title
+NOTE: title of the card
+EN: The gate and the court
+ES: La puerta y el atrio
+NEW: 
+
+### visit.gate.text
+NOTE: spoken, shown as subtitles
+EN: This is the gate of the court, on the east side. Linen hangings enclose a space one hundred cubits long and fifty wide. There is only one way in: this screen, twenty cubits wide, woven in blue, purple and scarlet. Everything here was made to be taken down, carried through the wilderness and set up again. Walk straight ahead. Each thing you meet will bring you closer to the center.
+ES: Esta es la puerta del atrio, en el lado oriental. Unas cortinas de lino rodean un espacio de cien codos de largo por cincuenta de ancho. Hay una sola entrada: esta cortina de veinte codos, tejida en azul, púrpura y carmesí. Todo lo que ves se hizo para desmontarse, llevarse por el desierto y volver a levantarse. Camina hacia adelante. Cada cosa que encuentres te acercará más al centro.
+NEW: 
+
+### visit.gate.note
+NOTE: small note under the text
+EN: The court is about 44 by 22 meters. This model uses a cubit of 44.5 centimeters.
+ES: El atrio mide unos 44 por 22 metros. Este modelo usa un codo de 44,5 centímetros.
+NEW: 
+
+### visit.altar.title
+NOTE: title of the card
+EN: The bronze altar
+ES: El altar de bronce
+NEW: 
+
+### visit.altar.text
+NOTE: spoken, shown as subtitles
+EN: The first thing inside the gate is the altar of burnt offering, five cubits square and three high. It is acacia wood covered with bronze, with a horn at each corner and poles for carrying it. Here we offered the sacrifices the people brought. The fire was never to go out. After Korah rebelled, I gathered the bronze censers of the men who died, and they were hammered into a covering for this altar, as a warning. No one reaches the tent without first passing this place.
+ES: Lo primero al cruzar la puerta es el altar del holocausto, de cinco codos por lado y tres de alto. Es de madera de acacia cubierta de bronce, con un cuerno en cada esquina y varas para transportarlo. Aquí ofrecíamos los sacrificios que traía el pueblo. El fuego nunca debía apagarse. Después de la rebelión de Coré, recogí los incensarios de bronce de los hombres que murieron, y con ellos se hicieron planchas para cubrir este altar, como advertencia. Nadie llega a la tienda sin pasar primero por este lugar.
+NEW: 
+
+### visit.altar.note
+NOTE: small note under the text
+EN: The altar is a little over two meters across.
+ES: El altar mide algo más de dos metros de ancho.
+NEW: 
+
+### visit.altar.lit.title
+NOTE: title of the card
+EN: The fire on the altar
+ES: El fuego del altar
+NEW: 
+
+### visit.altar.lit.text
+NOTE: spoken, shown as subtitles
+EN: The fire is burning. When my father, my brothers and I began to serve here, fire came out from before the Lord and burned up the offering on this altar. All the people saw it. They shouted and fell on their faces. After that, new wood was laid on the fire every morning. It was never to go out.
+ES: El fuego está ardiendo. Cuando mi padre, mis hermanos y yo comenzamos a servir aquí, salió fuego de delante de Jehová y consumió la ofrenda sobre este altar. Todo el pueblo lo vio. Gritaron de alegría y se postraron rostro en tierra. Desde entonces, cada mañana se ponía leña nueva en el fuego. Nunca debía apagarse.
+NEW: 
+
+### visit.altar.lit.note
+NOTE: small note under the text
+EN: In Israel only the priests served at the altar. That you may light it is our own choice.
+ES: En Israel solo los sacerdotes servían en el altar. Que tú puedas encenderlo es decisión nuestra.
+NEW: 
+
+### visit.altar.told.title
+NOTE: title of the card
+EN: Ithamar at the bronze altar
+ES: Itamar en el altar de bronce
+NEW: 
+
+### visit.altar.told.text
+NOTE: spoken, shown as subtitles
+EN: Come closer. I am Ithamar, son of Aaron and brother of Eleazar. This is the altar of burnt offering, five cubits square and three high, made of acacia wood covered with bronze. Here we offered the sacrifices the people brought. Every morning we laid new wood on the fire, because it was never to go out. After Korah rebelled, my brother gathered the bronze censers of the men who died, and they were hammered into a covering for this altar, as a warning. No one reaches the tent without first passing this place.
+ES: Acércate. Soy Itamar, hijo de Aarón y hermano de Eleazar. Este es el altar del holocausto, de cinco codos por lado y tres de alto, hecho de madera de acacia cubierta de bronce. Aquí ofrecíamos los sacrificios que traía el pueblo. Cada mañana poníamos leña nueva en el fuego, porque nunca debía apagarse. Después de la rebelión de Coré, mi hermano recogió los incensarios de bronce de los hombres que murieron, y con ellos se hicieron planchas para cubrir este altar, como advertencia. Nadie llega a la tienda sin pasar primero por este lugar.
+NEW: 
+
+### visit.altar.told.note
+NOTE: small note under the text
+EN: The Bible does not say which priest did this work on a given day. Placing Ithamar at the altar is our choice.
+ES: La Biblia no dice qué sacerdote hacía este trabajo cada día. Poner a Itamar en el altar es decisión nuestra.
+NEW: 
+
+### visit.laver.title
+NOTE: title of the card
+EN: The laver
+ES: La fuente de bronce
+NEW: 
+
+### visit.laver.text
+NOTE: spoken, shown as subtitles
+EN: Between the altar and the tent stands the laver, a bronze basin filled with water. We washed our hands and feet here before we entered the tent or served at the altar. If we did not wash, we would die. It was made from the bronze mirrors of the women who served at the entrance.
+ES: Entre el altar y la tienda está la fuente, una pila de bronce llena de agua. Aquí nos lavábamos las manos y los pies antes de entrar en la tienda o de servir en el altar. Si no nos lavábamos, moriríamos. Se hizo con los espejos de bronce de las mujeres que servían a la entrada.
+NEW: 
+
+### visit.laver.note
+NOTE: small note under the text
+EN: Exodus gives no size or shape for the basin, so the form you see is a reconstruction.
+ES: Éxodo no indica el tamaño ni la forma de la fuente, así que la que ves es una reconstrucción.
+NEW: 
+
+### visit.laver.told.title
+NOTE: title of the card
+EN: Phinehas at the laver
+ES: Finees en la fuente de bronce
+NEW: 
+
+### visit.laver.told.text
+NOTE: spoken, shown as subtitles
+EN: You have reached the laver. I am Phinehas, son of Eleazar and grandson of Aaron. This bronze basin stands between the altar and the tent, and it is filled with water. We washed our hands and feet here before we entered the tent or served at the altar. If we did not wash, we would die. It was made from the bronze mirrors of the women who served at the entrance.
+ES: Has llegado a la fuente. Soy Finees, hijo de Eleazar y nieto de Aarón. Esta pila de bronce está entre el altar y la tienda, y está llena de agua. Aquí nos lavábamos las manos y los pies antes de entrar en la tienda o de servir en el altar. Si no nos lavábamos, moriríamos. Se hizo con los espejos de bronce de las mujeres que servían a la entrada.
+NEW: 
+
+### visit.laver.told.note
+NOTE: small note under the text
+EN: The Bible does not say which priest did this work on a given day. Placing Phinehas at the laver is our choice.
+ES: La Biblia no dice qué sacerdote hacía este trabajo cada día. Poner a Finees en la fuente es decisión nuestra.
+NEW: 
+
+### visit.priest.title
+NOTE: title of the card
+EN: The high priest
+ES: El sumo sacerdote
+NEW: 
+
+### visit.priest.text
+NOTE: spoken, shown as subtitles
+EN: These are my garments as high priest. Over a white linen coat I wear a blue robe, its hem lined with gold bells and pomegranates. Above it is the ephod, woven with gold, blue, purple and scarlet. Twelve stones on my chest carry the names of the tribes of Israel, and two onyx stones on my shoulders carry the same names again. When I go in, I carry the whole people with me. The gold plate on my turban reads: Holiness to the Lord. My father wore these garments before me, and Moses put them on me the day he died.
+ES: Estas son mis vestiduras de sumo sacerdote. Sobre una túnica de lino blanco llevo un manto azul, con campanillas de oro y granadas en el borde. Encima está el efod, tejido con oro, azul, púrpura y carmesí. Doce piedras sobre mi pecho llevan los nombres de las tribus de Israel, y dos piedras de ónice en mis hombros repiten esos mismos nombres. Cuando entro, llevo conmigo a todo el pueblo. La lámina de oro de mi turbante dice: Santidad a Jehová. Mi padre llevó estas vestiduras antes que yo, y Moisés me las puso el día en que él murió.
+NEW: 
+
+### visit.tent.title
+NOTE: title of the card
+EN: The tent
+ES: La tienda
+NEW: 
+
+### visit.tent.text
+NOTE: spoken, shown as subtitles
+EN: Here is the tabernacle itself, thirty cubits long, ten wide and ten high. Its walls are acacia wood covered with gold, standing in silver sockets. Four layers cover them: woven linen with figures of cherubim, then goat hair, then ram skins dyed red, and an outer layer of hides. From outside it looks plain. The gold and the color are on the inside. Come in.
+ES: Este es el tabernáculo mismo, de treinta codos de largo, diez de ancho y diez de alto. Sus paredes son de madera de acacia cubierta de oro, apoyadas en bases de plata. Las cubren cuatro capas: lino tejido con figuras de querubines, luego pelo de cabra, luego pieles de carnero teñidas de rojo y, por fuera, otra capa de pieles. Desde afuera parece sencillo. El oro y el color están adentro. Entra.
+NEW: 
+
+### visit.tent.note
+NOTE: small note under the text
+EN: The tent is about 13 meters long. Scholars still debate the exact form of the frames and the roof. This model shows open frames and a flat roof.
+ES: La tienda mide unos 13 metros de largo. Los estudiosos aún debaten la forma exacta de los armazones y del techo. Este modelo muestra armazones abiertos y un techo plano.
+NEW: 
+
+### visit.lampstand.text
+NOTE: spoken, shown as subtitles
+EN: You are now in the Holy Place, where only priests may enter. On the south side stands the lampstand, hammered from a single talent of pure gold. Six branches grow from its center, decorated with almond blossoms. Its seven lamps burn pure olive oil from evening until morning. On the journey, that oil was in my care. There are no windows here. All the light you see comes from these seven flames.
+ES: Ahora estás en el Lugar Santo, donde solo pueden entrar los sacerdotes. En el lado sur está el candelabro, labrado a martillo de un solo talento de oro puro. De su centro salen seis brazos adornados con flores de almendro. Sus siete lámparas arden con aceite puro de oliva desde la tarde hasta la mañana. En el camino, ese aceite estaba a mi cargo. Aquí no hay ventanas. Toda la luz que ves viene de estas siete llamas.
+NEW: 
+
+### visit.lampstand.note
+NOTE: small note under the text
+EN: A talent is about 34 kilograms.
+ES: Un talento equivale a unos 34 kilos.
+NEW: 
+
+### visit.table.title
+NOTE: title of the card
+EN: The table of the bread
+ES: La mesa de los panes
+NEW: 
+
+### visit.table.text
+NOTE: spoken, shown as subtitles
+EN: Across from the lampstand, on the north side, is the table, made of acacia wood covered with gold. On it lie twelve loaves in two rows of six, one for each tribe. Every Sabbath we set out fresh bread, and we ate the old loaves in a holy place. The bread is always here, a lasting sign of the covenant between God and Israel.
+ES: Frente al candelabro, en el lado norte, está la mesa, de madera de acacia cubierta de oro. Sobre ella hay doce panes en dos hileras de seis, uno por cada tribu. Cada sábado poníamos pan nuevo, y comíamos los panes anteriores en un lugar santo. El pan está siempre aquí, señal duradera del pacto entre Dios e Israel.
+NEW: 
+
+### visit.incense.title
+NOTE: title of the card
+EN: The altar of incense
+ES: El altar del incienso
+NEW: 
+
+### visit.incense.text
+NOTE: spoken, shown as subtitles
+EN: This small gold altar stands just before the veil, one cubit square and two high. No animal is offered on it. Every morning and every evening, when I tend the lamps, I burn incense here. The incense has its own recipe, and no one may make it for himself. Its smoke rises in front of the veil, at the edge of the most sacred room.
+ES: Este pequeño altar de oro está justo delante del velo. Mide un codo por lado y dos de alto. En él no se ofrece ningún animal. Cada mañana y cada tarde, al atender las lámparas, quemo incienso aquí. El incienso tiene su propia receta, y nadie puede prepararlo para sí mismo. Su humo sube frente al velo, al borde de la sala más sagrada.
+NEW: 
+
+### visit.veil.title
+NOTE: title of the card
+EN: The veil
+ES: El velo
+NEW: 
+
+### visit.veil.text
+NOTE: spoken, shown as subtitles
+EN: The veil divides the Holy Place from the Most Holy Place. It is woven in blue, purple and scarlet, with figures of cherubim, and hangs from four pillars covered with gold. Only the high priest may go beyond it, and only on one day of the year, the Day of Atonement. My father went in, and after him I did. In our days no one else could follow. Here, you may walk through and look.
+ES: El velo separa el Lugar Santo del Lugar Santísimo. Está tejido en azul, púrpura y carmesí, con figuras de querubines, y cuelga de cuatro columnas cubiertas de oro. Solo el sumo sacerdote puede pasar, y solo un día al año, el Día de la Expiación. Mi padre entró, y después de él entré yo. En nuestros días nadie más podía seguirnos. Aquí, tú puedes atravesarlo y mirar.
+NEW: 
+
+### visit.ark.title
+NOTE: title of the card
+EN: The ark of the covenant
+ES: El arca del pacto
+NEW: 
+
+### visit.ark.text
+NOTE: spoken, shown as subtitles
+EN: This is the Most Holy Place, ten cubits long, wide and high. It holds one thing: the ark of the covenant, a chest covered with gold. Inside are the tablets of the covenant. Its lid, the mercy seat, is pure gold, with two cherubim facing each other, their wings spread over it. From between them, God said he would meet with Moses and speak. This is the center of the whole camp, and the end of our walk.
+ES: Este es el Lugar Santísimo, de diez codos de largo, de ancho y de alto. Guarda una sola cosa: el arca del pacto, un cofre cubierto de oro. Adentro están las tablas del pacto. Su cubierta, el propiciatorio, es de oro puro, con dos querubines frente a frente y las alas extendidas sobre ella. Desde en medio de ellos, Dios dijo que se encontraría con Moisés y le hablaría. Este es el centro de todo el campamento, y el final de nuestro recorrido.
+NEW: 
+
+### visit.ark.note
+NOTE: small note under the text
+EN: The ark is a little over one meter long.
+ES: El arca mide poco más de un metro de largo.
+NEW: 
+
+### visit.ark.inside.title
+NOTE: title of the card
+EN: Inside the ark
+ES: Dentro del arca
+NEW: 
+
+### visit.ark.inside.text
+NOTE: spoken, shown as subtitles
+EN: In my days the ark stayed closed, and no one looked inside. Here it opens, so that you can see what it held. These are the two stone tablets of the covenant. With them are the jar of manna and my father’s rod, the one that budded, blossomed and bore almonds. Take each one and look at it closely.
+ES: En mis días el arca permanecía cerrada, y nadie miraba adentro. Aquí se abre para que veas lo que guardaba. Estas son las dos tablas de piedra del pacto. Con ellas están la urna del maná y la vara de mi padre, la que brotó, floreció y dio almendras. Toma cada una y mírala de cerca.
+NEW: 
+
+### visit.ark.inside.note
+NOTE: small note under the text
+EN: Exodus says only that the tablets were placed in the ark. Hebrews 9:4 adds the jar and the rod, so this model shows all three. First Kings 8:9 says that in Solomon’s time only the tablets were inside.
+ES: Éxodo solo dice que en el arca se pusieron las tablas. Hebreos 9:4 añade la urna y la vara, y por eso este modelo muestra las tres cosas. Primero de Reyes 8:9 dice que en tiempos de Salomón solo estaban las tablas.
+NEW: 
+
+### visit.ark.items.tablets.title
+NOTE: title of the card
+EN: The tablets of the covenant
+ES: Las tablas del pacto
+NEW: 
+
+### visit.ark.items.tablets.text
+NOTE: spoken, shown as subtitles
+EN: Two tablets of stone, with the Ten Commandments. God gave Moses the first pair on the mountain. When Moses came down and saw the golden calf, he threw them down and they broke. Then God told him to cut two more like the first, and the same words were written on them. Moses put them in the ark.
+ES: Dos tablas de piedra, con los Diez Mandamientos. Dios le dio a Moisés las primeras en el monte. Cuando Moisés bajó y vio el becerro de oro, las arrojó y se quebraron. Entonces Dios le mandó labrar otras dos como las primeras, y en ellas se escribieron las mismas palabras. Moisés las puso en el arca.
+NEW: 
+
+### visit.ark.items.tablets.note
+NOTE: small note under the text
+EN: Exodus gives no size and does not say how the words were divided. Here each tablet is about 44 by 30 centimeters. The letters are early Hebrew, read from right to left, and give the opening words of each commandment.
+ES: Éxodo no indica su tamaño ni cómo se repartían las palabras. Aquí cada tabla mide unos 44 por 30 centímetros. Las letras son hebreas antiguas, se leen de derecha a izquierda y dan las primeras palabras de cada mandamiento.
+NEW: 
+
+### visit.ark.items.jar.title
+NOTE: title of the card
+EN: The jar of manna
+ES: La urna del maná
+NEW: 
+
+### visit.ark.items.jar.text
+NOTE: spoken, shown as subtitles
+EN: This is manna, the bread God gave us in the wilderness: small, white, and sweet like wafers with honey. Each person gathered one omer a day. Moses told my father to put one omer in a jar and keep it before the Lord, so that those born after us could see the bread we ate.
+ES: Esto es maná, el pan que Dios nos dio en el desierto: pequeño, blanco y dulce como hojuelas con miel. Cada persona recogía un gomer al día. Moisés le dijo a mi padre que pusiera un gomer en una urna y la guardara delante de Jehová, para que los que nacieran después vieran el pan que comimos.
+NEW: 
+
+### visit.ark.items.jar.note
+NOTE: small note under the text
+EN: An omer is about two liters. Exodus says the jar was kept before the covenant. Hebrews says it was gold and places it in the ark. Its shape here is a reconstruction.
+ES: Un gomer equivale a unos dos litros. Éxodo dice que la urna se guardó delante del pacto. Hebreos dice que era de oro y la sitúa dentro del arca. Su forma aquí es una reconstrucción.
+NEW: 
+
+### visit.ark.items.rod.title
+NOTE: title of the card
+EN: Aaron’s rod
+ES: La vara de Aarón
+NEW: 
+
+### visit.ark.items.rod.text
+NOTE: spoken, shown as subtitles
+EN: This was my father’s rod. When the people complained about who should serve as priest, the leader of each tribe gave Moses a rod, and he left them overnight in the tent. By morning my father’s rod had budded, blossomed and borne almonds. God had it kept as a sign, so that the complaining would end.
+ES: Esta era la vara de mi padre. Cuando el pueblo se quejó de quién debía servir como sacerdote, el jefe de cada tribu le dio una vara a Moisés, y él las dejó toda la noche en la tienda. Por la mañana, la vara de mi padre había echado brotes, flores y almendras. Dios mandó guardarla como señal, para que terminaran las quejas.
+NEW: 
+
+### visit.ark.items.rod.note
+NOTE: small note under the text
+EN: Numbers says the rod was kept before the covenant. Hebrews places it in the ark.
+ES: Números dice que la vara se guardó delante del pacto. Hebreos la sitúa dentro del arca.
+NEW: 
+
+==================================================
+PART 5. Bringing a lamb to the altar
+Also spoken by the priests.
+==================================================
+
+### lamb.flock.text
+NOTE: spoken, shown as subtitles
+EN: If your offering is from the flock, bring a male without blemish. Nothing blind, broken or maimed may be offered here. Look at them well, and choose one.
+ES: Si tu ofrenda es del rebaño, trae un macho sin defecto. Aquí no se puede ofrecer nada ciego, perniquebrado ni mutilado. Míralos bien y escoge uno.
+NEW: 
+
+### lamb.flock.note
+NOTE: small note under the text
+EN: People brought an animal of their own. The small flock at the gate is our choice, so that you have one to bring.
+ES: Cada persona traía un animal suyo. El pequeño rebaño junto a la puerta es decisión nuestra, para que tengas uno que traer.
+NEW: 
+
+### lamb.flock.led.text
+NOTE: spoken, shown as subtitles
+EN: This one has no blemish. Lead it through the gate and bring it to the altar. No one forces you. You bring it of your own free will.
+ES: Este no tiene defecto. Llévalo por la puerta y tráelo hasta el altar. Nadie te obliga. Lo traes por tu propia voluntad.
+NEW: 
+
+### lamb.flock.lame.title
+NOTE: title of the card
+EN: Not this one
+ES: Este no
+NEW: 
+
+### lamb.flock.lame.text
+NOTE: spoken, shown as subtitles
+EN: Look at how it walks. This one is lame, and it cannot be accepted. The Lord asks for one without blemish. Leave it with the flock, and choose another.
+ES: Mira cómo camina. Este está cojo y no puede ser aceptado. Jehová pide uno sin defecto. Déjalo con el rebaño y escoge otro.
+NEW: 
+
+### lamb.altar.title
+NOTE: title of the card
+EN: Your offering
+ES: Tu ofrenda
+NEW: 
+
+### lamb.altar.text
+NOTE: spoken, shown as subtitles
+EN: You have brought your offering before the Lord. Lay your hand on its head. It will be accepted for you, to make atonement for you.
+ES: Has traído tu ofrenda delante de Jehová. Pon tu mano sobre su cabeza. Será aceptada a tu favor, para hacer expiación por ti.
+NEW: 
+
+### lamb.hand.title
+NOTE: title of the card
+EN: Give the lamb to the priest
+ES: Entrega el cordero al sacerdote
+NEW: 
+
+### lamb.hand.text
+NOTE: spoken, shown as subtitles
+EN: Now give the lamb to me. We priests will lay the offering in order on the wood, over the fire of the altar.
+ES: Ahora entrégame el cordero. Los sacerdotes pondremos la ofrenda en orden sobre la leña, en el fuego del altar.
+NEW: 
+
+### lamb.hand.note
+NOTE: small note under the text
+EN: In Leviticus 1:5 the person who brings the animal also kills it. We leave that part out, and nothing of it is shown.
+ES: En Levítico 1:5, quien trae el animal también lo mata. Dejamos fuera esa parte y no se muestra nada de ella.
+NEW: 
+
+### lamb.smoke.title
+NOTE: title of the card
+EN: The smoke of the offering
+ES: El humo de la ofrenda
+NEW: 
+
+### lamb.smoke.text
+NOTE: spoken, shown as subtitles
+EN: This is the burnt offering. It goes up from the altar in fire and smoke, a sweet savor to the Lord. Every morning and every evening a lamb was offered here for all the people. This one you brought yourself.
+ES: Este es el holocausto. Sube del altar en fuego y humo, olor suave a Jehová. Cada mañana y cada tarde se ofrecía aquí un cordero por todo el pueblo. Este lo trajiste tú.
+NEW: 
+
+==================================================
+PART 6. The raising of the tabernacle
+Spoken by Eleazar while the visitor watches the tent go up.
+==================================================
+
+### raise.1.title
+NOTE: title of the card
+EN: Here we camp
+ES: Aquí acampamos
+NEW: 
+
+### raise.1.text
+NOTE: spoken, shown as subtitles
+EN: Where the cloud stops, there we camp. Now the Levites raise the tabernacle, in the order the Lord gave Moses.
+ES: Donde la nube se detiene, allí acampamos. Ahora los levitas levantan el tabernáculo, en el orden que Jehová le dio a Moisés.
+NEW: 
+
+### raise.2.title
+NOTE: title of the card
+EN: Silver sockets and golden frames
+ES: Bases de plata y tablas de oro
+NEW: 
+
+### raise.2.text
+NOTE: spoken, shown as subtitles
+EN: The sons of Merari set the silver sockets on the ground and stand the frames in them: twenty on the north, twenty on the south and eight on the west.
+ES: Los hijos de Merari ponen en el suelo las bases de plata y levantan sobre ellas las tablas: veinte al norte, veinte al sur y ocho al oeste.
+NEW: 
+
+### raise.3.title
+NOTE: title of the card
+EN: Bars and pillars
+ES: Barras y columnas
+NEW: 
+
+### raise.3.text
+NOTE: spoken, shown as subtitles
+EN: Bars covered with gold hold the frames together. Then the pillars for the veil and for the entrance are set up.
+ES: Unas barras cubiertas de oro sujetan las tablas. Después se levantan las columnas del velo y las de la entrada.
+NEW: 
+
+### raise.4.title
+NOTE: title of the card
+EN: Four coverings
+ES: Cuatro cubiertas
+NEW: 
+
+### raise.4.text
+NOTE: spoken, shown as subtitles
+EN: The sons of Gershon spread the coverings: first the linen with its cherubim, then goat hair, then ram skins dyed red, and over them all the outer hides.
+ES: Los hijos de Gersón extienden las cubiertas: primero el lino con sus querubines, luego el pelo de cabra, luego las pieles de carnero teñidas de rojo y, encima de todo, las pieles exteriores.
+NEW: 
+
+### raise.5.title
+NOTE: title of the card
+EN: The ark is brought in
+ES: Entra el arca
+NEW: 
+
+### raise.5.text
+NOTE: spoken, shown as subtitles
+EN: Now the sons of Kohath arrive with the holy things. They carry the ark on their shoulders, under a blue cloth, and they must not touch it. Inside, the veil is hung before it.
+ES: Ahora llegan los hijos de Coat con las cosas santas. Llevan el arca sobre sus hombros, bajo un paño azul, y no deben tocarla. Adentro se cuelga el velo delante de ella.
+NEW: 
+
+### raise.6.title
+NOTE: title of the card
+EN: Table, lampstand and incense
+ES: Mesa, candelero e incienso
+NEW: 
+
+### raise.6.text
+NOTE: spoken, shown as subtitles
+EN: After the ark come the table, the lampstand and the altar of incense, each one covered for the journey. Then the screen is hung at the entrance.
+ES: Después del arca entran la mesa, el candelero y el altar del incienso, cada uno cubierto para el viaje. Luego se cuelga la cortina de la entrada.
+NEW: 
+
+### raise.7.title
+NOTE: title of the card
+EN: The altar and the laver
+ES: El altar y la fuente
+NEW: 
+
+### raise.7.text
+NOTE: spoken, shown as subtitles
+EN: The bronze altar is set in front of the entrance. The laver goes between the altar and the tent.
+ES: El altar de bronce se pone delante de la entrada. La fuente va entre el altar y la tienda.
+NEW: 
+
+### raise.8.title
+NOTE: title of the card
+EN: The court
+ES: El atrio
+NEW: 
+
+### raise.8.text
+NOTE: spoken, shown as subtitles
+EN: Last comes the court: the pillars in their bronze sockets, the linen hangings between them, and the screen at the gate.
+ES: Por último, el atrio: las columnas en sus bases de bronce, las cortinas de lino entre ellas y la cortina de la puerta.
+NEW: 
+
+### raise.9.title
+NOTE: title of the card
+EN: The cloud covers the tent
+ES: La nube cubre la tienda
+NEW: 
+
+### raise.9.text
+NOTE: spoken, shown as subtitles
+EN: The work is finished. The cloud covers the tabernacle, and here we stay until it rises again.
+ES: La obra está terminada. La nube cubre el tabernáculo, y aquí nos quedamos hasta que vuelva a alzarse.
+NEW: 
+
+### raise.9.note
+NOTE: small note under the text
+EN: Exodus gives the order of the work, and Numbers says who carried each part. The single day, the number of people and where the wagons stand are our choice.
+ES: Éxodo da el orden del trabajo y Números dice quién llevaba cada parte. Que todo ocurra en un solo día, el número de personas y el lugar de los carros son decisión nuestra.
+NEW: 
+
+==================================================
+PART 7. The tribes of Israel
+Cards to read; nobody speaks them. Keep the line breaks.
+==================================================
+
+### tribe.judah.text
+NOTE: text on the card
+EN: From Judah, fourth son of Jacob and Leah.
+Leader: Nahshon, son of Amminadab.
+Census: 74,600 men, twenty and older, able to go to war.
+
+Camps on the east side, toward the sunrise, and leads the first division: 186,400 men. When the cloud lifts, Judah sets out before everyone else.
+ES: Desciende de Judá, cuarto hijo de Jacob y Lea.
+Jefe: Naasón, hijo de Aminadab.
+Censo: 74.600 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa al este, hacia donde sale el sol, y dirige la primera división: 186.400 hombres. Cuando la nube se alza, Judá sale antes que todos.
+NEW: 
+
+### tribe.judah.note
+NOTE: small note under the text
+EN: Nahshon was the first leader to bring his offering for the altar. Bezalel, the craftsman who made the tabernacle, was of this tribe. Second census, almost forty years later: 76,500 (Numbers 26:22). How the leader and the families look is our idea.
+ES: Naasón fue el primer jefe en traer su ofrenda para el altar. Bezaleel, el artesano que hizo el tabernáculo, era de esta tribu. Segundo censo, casi cuarenta años después: 76.500 (Números 26:22). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.issachar.text
+NOTE: text on the card
+EN: From Issachar, ninth son of Jacob, fifth of Leah.
+Leader: Nethanel, son of Zuar.
+Census: 54,400 men, twenty and older, able to go to war.
+
+Camps beside Judah on the east and marches in the first division. Nethanel brought the second offering for the altar.
+ES: Desciende de Isacar, noveno hijo de Jacob, quinto de Lea.
+Jefe: Natanael, hijo de Zuar.
+Censo: 54.400 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Judá, al este, y marcha en la primera división. Natanael trajo la segunda ofrenda para el altar.
+NEW: 
+
+### tribe.issachar.note
+NOTE: small note under the text
+EN: In King David’s time its men were known for understanding the times. Second census, almost forty years later: 64,300 (Numbers 26:25). How the leader and the families look is our idea.
+ES: En tiempos del rey David, sus hombres eran conocidos por entender los tiempos. Segundo censo, casi cuarenta años después: 64.300 (Números 26:25). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.zebulun.text
+NOTE: text on the card
+EN: From Zebulun, tenth son of Jacob, sixth of Leah.
+Leader: Eliab, son of Helon.
+Census: 57,400 men, twenty and older, able to go to war.
+
+Camps beside Judah on the east and closes the first division. Right behind it come the Levites who carry the tent itself.
+ES: Desciende de Zabulón, décimo hijo de Jacob, sexto de Lea.
+Jefe: Eliab, hijo de Helón.
+Censo: 57.400 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Judá, al este, y cierra la primera división. Justo detrás van los levitas que cargan la tienda.
+NEW: 
+
+### tribe.zebulun.note
+NOTE: small note under the text
+EN: Later it sent David fifty thousand soldiers who kept their ranks. Second census, almost forty years later: 60,500 (Numbers 26:27). How the leader and the families look is our idea.
+ES: Más tarde envió a David cincuenta mil soldados que no rompían filas. Segundo censo, casi cuarenta años después: 60.500 (Números 26:27). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.reuben.text
+NOTE: text on the card
+EN: From Reuben, firstborn of Jacob and Leah.
+Leader: Elizur, son of Shedeur.
+Census: 46,500 men, twenty and older, able to go to war.
+
+Camps on the south side and leads the second division: 151,450 men. It sets out after the Levites who carry the tent.
+ES: Desciende de Rubén, primogénito de Jacob y Lea.
+Jefe: Elisur, hijo de Sedeur.
+Censo: 46.500 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa al sur y dirige la segunda división: 151.450 hombres. Sale después de los levitas que cargan la tienda.
+NEW: 
+
+### tribe.reuben.note
+NOTE: small note under the text
+EN: Reuben was the oldest, but he lost the rights of the firstborn, and they passed to the sons of Joseph. Second census, almost forty years later: 43,730 (Numbers 26:7). How the leader and the families look is our idea.
+ES: Rubén era el mayor, pero perdió los derechos de primogénito, y pasaron a los hijos de José. Segundo censo, casi cuarenta años después: 43.730 (Números 26:7). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.simeon.text
+NOTE: text on the card
+EN: From Simeon, second son of Jacob and Leah.
+Leader: Shelumiel, son of Zurishaddai.
+Census: 59,300 men, twenty and older, able to go to war.
+
+Camps beside Reuben on the south and marches in the second division. Shelumiel brought the fifth offering for the altar.
+ES: Desciende de Simeón, segundo hijo de Jacob y Lea.
+Jefe: Selumiel, hijo de Zurisadai.
+Censo: 59.300 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Rubén, al sur, y marcha en la segunda división. Selumiel trajo la quinta ofrenda para el altar.
+NEW: 
+
+### tribe.simeon.note
+NOTE: small note under the text
+EN: By the second census it had lost more men than any other tribe. Second census, almost forty years later: 22,200 (Numbers 26:14). How the leader and the families look is our idea.
+ES: Para el segundo censo había perdido más hombres que ninguna otra tribu. Segundo censo, casi cuarenta años después: 22.200 (Números 26:14). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.gad.text
+NOTE: text on the card
+EN: From Gad, seventh son of Jacob, first of Zilpah.
+Leader: Eliasaph, son of Deuel.
+Census: 45,650 men, twenty and older, able to go to war.
+
+Camps beside Reuben on the south and closes the second division. Behind it come the Levites who carry the ark and the holy things.
+ES: Desciende de Gad, séptimo hijo de Jacob, primero de Zilpa.
+Jefe: Eliasaf, hijo de Deuel.
+Censo: 45.650 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Rubén, al sur, y cierra la segunda división. Detrás van los levitas que cargan el arca y las cosas santas.
+NEW: 
+
+### tribe.gad.note
+NOTE: small note under the text
+EN: Later Gad asked for grazing land east of the Jordan, and promised to cross over armed and fight beside the others first. Second census, almost forty years later: 40,500 (Numbers 26:18). How the leader and the families look is our idea.
+ES: Más tarde Gad pidió tierras de pasto al este del Jordán, y prometió cruzar armado y pelear primero junto a los demás. Segundo censo, casi cuarenta años después: 40.500 (Números 26:18). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.ephraim.text
+NOTE: text on the card
+EN: From Ephraim, younger son of Joseph and grandson of Jacob.
+Leader: Elishama, son of Ammihud.
+Census: 40,500 men, twenty and older, able to go to war.
+
+Camps on the west side, behind the tabernacle, and leads the third division: 108,100 men. It follows the ark and the holy things.
+ES: Desciende de Efraín, hijo menor de José y nieto de Jacob.
+Jefe: Elisama, hijo de Amiud.
+Censo: 40.500 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa al oeste, detrás del tabernáculo, y dirige la tercera división: 108.100 hombres. Sigue al arca y las cosas santas.
+NEW: 
+
+### tribe.ephraim.note
+NOTE: small note under the text
+EN: Jacob blessed Ephraim ahead of his older brother. Joshua was of this tribe. Second census, almost forty years later: 32,500 (Numbers 26:37). How the leader and the families look is our idea.
+ES: Jacob bendijo a Efraín antes que a su hermano mayor. Josué era de esta tribu. Segundo censo, casi cuarenta años después: 32.500 (Números 26:37). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.manasseh.text
+NOTE: text on the card
+EN: From Manasseh, firstborn of Joseph and grandson of Jacob.
+Leader: Gamaliel, son of Pedahzur.
+Census: 32,200 men, twenty and older, able to go to war.
+
+Camps beside Ephraim on the west and marches in the third division.
+ES: Desciende de Manasés, primogénito de José y nieto de Jacob.
+Jefe: Gamaliel, hijo de Pedasur.
+Censo: 32.200 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Efraín, al oeste, y marcha en la tercera división.
+NEW: 
+
+### tribe.manasseh.note
+NOTE: small note under the text
+EN: It had the fewest men in the first census and grew the most by the second. The five daughters of Zelophehad, who asked for land of their own and received it, were of this tribe. Second census, almost forty years later: 52,700 (Numbers 26:34). How the leader and the families look is our idea.
+ES: Tuvo menos hombres que nadie en el primer censo y fue la que más creció para el segundo. Las cinco hijas de Zelofehad, que pidieron tierra propia y la recibieron, eran de esta tribu. Segundo censo, casi cuarenta años después: 52.700 (Números 26:34). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.benjamin.text
+NOTE: text on the card
+EN: From Benjamin, youngest son of Jacob, second of Rachel.
+Leader: Abidan, son of Gideoni.
+Census: 35,400 men, twenty and older, able to go to war.
+
+Camps beside Ephraim on the west and closes the third division.
+ES: Desciende de Benjamín, hijo menor de Jacob, segundo de Raquel.
+Jefe: Abidán, hijo de Gedeoni.
+Censo: 35.400 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Efraín, al oeste, y cierra la tercera división.
+NEW: 
+
+### tribe.benjamin.note
+NOTE: small note under the text
+EN: Saul, the first king of Israel, and the apostle Paul were of this tribe. Second census, almost forty years later: 45,600 (Numbers 26:41). How the leader and the families look is our idea.
+ES: Saúl, el primer rey de Israel, y el apóstol Pablo eran de esta tribu. Segundo censo, casi cuarenta años después: 45.600 (Números 26:41). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.dan.text
+NOTE: text on the card
+EN: From Dan, fifth son of Jacob, first of Bilhah.
+Leader: Ahiezer, son of Ammishaddai.
+Census: 62,700 men, twenty and older, able to go to war.
+
+Camps on the north side and leads the fourth division: 157,600 men. It marches last, as the rear guard of the whole camp.
+ES: Desciende de Dan, quinto hijo de Jacob, primero de Bilha.
+Jefe: Ahiezer, hijo de Amisadai.
+Censo: 62.700 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa al norte y dirige la cuarta división: 157.600 hombres. Marcha al final, como retaguardia de todo el campamento.
+NEW: 
+
+### tribe.dan.note
+NOTE: small note under the text
+EN: Oholiab, who worked beside Bezalel on the tabernacle, was of this tribe. Second census, almost forty years later: 64,400 (Numbers 26:43). How the leader and the families look is our idea.
+ES: Aholiab, que trabajó junto a Bezaleel en el tabernáculo, era de esta tribu. Segundo censo, casi cuarenta años después: 64.400 (Números 26:43). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.asher.text
+NOTE: text on the card
+EN: From Asher, eighth son of Jacob, second of Zilpah.
+Leader: Pagiel, son of Ochran.
+Census: 41,500 men, twenty and older, able to go to war.
+
+Camps beside Dan on the north and marches in the rear guard.
+ES: Desciende de Aser, octavo hijo de Jacob, segundo de Zilpa.
+Jefe: Pagiel, hijo de Ocrán.
+Censo: 41.500 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Dan, al norte, y marcha en la retaguardia.
+NEW: 
+
+### tribe.asher.note
+NOTE: small note under the text
+EN: Anna, the prophetess who spoke of the child Jesus in the temple, was of this tribe. Second census, almost forty years later: 53,400 (Numbers 26:47). How the leader and the families look is our idea.
+ES: Ana, la profetisa que habló del niño Jesús en el templo, era de esta tribu. Segundo censo, casi cuarenta años después: 53.400 (Números 26:47). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.naphtali.text
+NOTE: text on the card
+EN: From Naphtali, sixth son of Jacob, second of Bilhah.
+Leader: Ahira, son of Enan.
+Census: 53,400 men, twenty and older, able to go to war.
+
+Camps beside Dan on the north. It is the last tribe in the line of march, so no one is left behind it.
+ES: Desciende de Neftalí, sexto hijo de Jacob, segundo de Bilha.
+Jefe: Ahira, hijo de Enán.
+Censo: 53.400 hombres de veinte años arriba, aptos para la guerra.
+
+Acampa junto a Dan, al norte. Es la última tribu en la marcha, así que nadie queda detrás de ella.
+NEW: 
+
+### tribe.naphtali.note
+NOTE: small note under the text
+EN: Barak, who fought beside Deborah, was of this tribe. Second census, almost forty years later: 45,400 (Numbers 26:50). How the leader and the families look is our idea.
+ES: Barac, que luchó junto a Débora, era de esta tribu. Segundo censo, casi cuarenta años después: 45.400 (Números 26:50). El aspecto del jefe y de las familias es idea nuestra.
+NEW: 
+
+### tribe.levi.text
+NOTE: text on the card
+EN: From Levi, third son of Jacob and Leah.
+Leader: Eleazar, son of Aaron, over the heads of the three clans.
+Census: 22,000 males, a month and older. They are not counted for war.
+
+They camp around the tabernacle, guard it, take it down, carry it and set it up again.
+Gershon, west: the coverings and curtains.
+Kohath, south: the ark, table, lampstand and altars.
+Merari, north: the boards, pillars and bases.
+ES: Desciende de Leví, tercer hijo de Jacob y Lea.
+Jefe: Eleazar, hijo de Aarón, sobre los jefes de los tres clanes.
+Censo: 22.000 varones de un mes arriba. No se cuentan para la guerra.
+
+Acampan alrededor del tabernáculo, lo guardan, lo desarman, lo cargan y lo vuelven a levantar.
+Gersón, al oeste: las cubiertas y cortinas.
+Coat, al sur: el arca, la mesa, el candelero y los altares.
+Merari, al norte: las tablas, columnas y basas.
+NEW: 
+
+### tribe.levi.note
+NOTE: small note under the text
+EN: Moses, Aaron and the priests camp on the east, before the gate.
+ES: Moisés, Aarón y los sacerdotes acampan al este, delante de la puerta.
+NEW: 
