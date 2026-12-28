@@ -621,6 +621,16 @@ EN: Ambience: off
 ES: Ambiente: apagado
 NEW: 
 
+### app.music.1
+EN: Music: off
+ES: Música: no
+NEW: 
+
+### app.music.2
+EN: Music: on
+ES: Música: sí
+NEW: 
+
 ### app.subs.1
 EN: Subtitles: off
 ES: Subtítulos: no
