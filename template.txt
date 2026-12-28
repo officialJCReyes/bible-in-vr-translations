@@ -304,16 +304,10 @@ EN: Behind the veil is the ark, with two cherubim of gold on its cover. It is 2�
 ES: Detrás del velo está el arca, con dos querubines de oro sobre su cubierta. Mide 2½ codos de largo, y 1½ de ancho y de alto.
 NEW: 
 
-### web.scene.statue
+### web.scene.upper-room
 NOTE: name of a scene that is coming
-EN: The statue in Nebuchadnezzar’s dream
-ES: La estatua del sueño de Nabucodonosor
-NEW: 
-
-### web.scene.noah
-NOTE: name of a scene that is coming
-EN: Noah’s ark
-ES: El arca de Noé
+EN: The Upper Room
+ES: El aposento alto
 NEW: 
 
 ### web.scene.cross
@@ -322,10 +316,34 @@ EN: The cross and the empty tomb
 ES: La cruz y la tumba vacía
 NEW: 
 
+### web.scene.noah
+NOTE: name of a scene that is coming
+EN: Noah’s ark
+ES: El arca de Noé
+NEW: 
+
+### web.scene.statue
+NOTE: name of a scene that is coming
+EN: The statue in Nebuchadnezzar’s dream
+ES: La estatua del sueño de Nabucodonosor
+NEW: 
+
 ### web.scene.nativity
 NOTE: name of a scene that is coming
 EN: The Nativity
 ES: El nacimiento de Jesús
+NEW: 
+
+### web.scene.red-sea
+NOTE: name of a scene that is coming
+EN: The Red Sea
+ES: El mar Rojo
+NEW: 
+
+### web.scene.writing
+NOTE: name of a scene that is coming
+EN: The writing on the wall
+ES: La escritura en la pared
 NEW: 
 
 ### web.verse.altar.text
@@ -1737,7 +1755,7 @@ NEW:
 
 ==================================================
 PART 7. The tribes of Israel
-Cards to read; nobody speaks them. Keep the line breaks.
+Cards to read, and what Eleazar says meanwhile. Keep the line breaks.
 ==================================================
 
 ### tribe.judah.text
@@ -1748,6 +1766,12 @@ Leader: Nahshon, son of Amminadab
 ES: Al este, primera en la marcha
 Jefe: Naasón, hijo de Aminadab
 74.600 hombres aptos para la guerra
+NEW: 
+
+### tribe.judah.spoken
+NOTE: spoken, shown as subtitles
+EN: This is Judah, camped toward the sunrise. When the cloud lifts, their banner sets out first. Nahshon, my mother’s brother, leads them, and he was the first to bring an offering for the altar. Bezalel, who made the ark, is one of them.
+ES: Esta es Judá, acampada hacia donde sale el sol. Cuando la nube se alza, su estandarte sale primero. Los dirige Naasón, hermano de mi madre, y él fue el primero en traer una ofrenda para el altar. Bezaleel, que hizo el arca, es uno de ellos.
 NEW: 
 
 ### tribe.judah.note
@@ -1766,6 +1790,12 @@ Jefe: Natanael, hijo de Zuar
 54.400 hombres aptos para la guerra
 NEW: 
 
+### tribe.issachar.spoken
+NOTE: spoken, shown as subtitles
+EN: Beside Judah camps Issachar. On the second day of the offerings, their leader Nethanel came with silver dishes, and a gold spoon full of incense.
+ES: Junto a Judá acampa Isacar. El segundo día de las ofrendas, su jefe Natanael vino con vasijas de plata y una cuchara de oro llena de incienso.
+NEW: 
+
 ### tribe.issachar.note
 NOTE: small note under the text
 EN: From Issachar, ninth son of Jacob, fifth of Leah. The men counted were twenty and older. Camps beside Judah on the east and marches in the first division. Nethanel brought the second offering for the altar. In King David’s time its men were known for understanding the times. Second census, almost forty years later: 64,300 (Numbers 26:25). How the leader and the families look is our idea.
@@ -1780,6 +1810,12 @@ Leader: Eliab, son of Helon
 ES: Al este, junto a Judá
 Jefe: Eliab, hijo de Helón
 57.400 hombres aptos para la guerra
+NEW: 
+
+### tribe.zebulun.spoken
+NOTE: spoken, shown as subtitles
+EN: Zebulun is the third tribe on the east, and Eliab leads them. When we travel, the Levites follow right behind them with the curtains and boards of the tabernacle on their wagons.
+ES: Zabulón es la tercera tribu del este, y Eliab los dirige. Cuando viajamos, los levitas van justo detrás de ellos, con las cortinas y las tablas del tabernáculo en sus carros.
 NEW: 
 
 ### tribe.zebulun.note
@@ -1798,6 +1834,12 @@ Jefe: Elisur, hijo de Sedeur
 46.500 hombres aptos para la guerra
 NEW: 
 
+### tribe.reuben.spoken
+NOTE: spoken, shown as subtitles
+EN: On the south camps Reuben, the tribe of Jacob’s firstborn. Elizur leads them. Simeon and Gad camp with them, and the three set out second.
+ES: Al sur acampa Rubén, la tribu del primogénito de Jacob. Elisur los dirige. Simeón y Gad acampan con ellos, y las tres tribus salen en segundo lugar.
+NEW: 
+
 ### tribe.reuben.note
 NOTE: small note under the text
 EN: From Reuben, firstborn of Jacob and Leah. The men counted were twenty and older. Camps on the south side and leads the second division: 151,450 men. It sets out after the Levites who carry the tent. Reuben was the oldest, but he lost the rights of the firstborn, and they passed to the sons of Joseph. Second census, almost forty years later: 43,730 (Numbers 26:7). How the leader and the families look is our idea.
@@ -1812,6 +1854,12 @@ Leader: Shelumiel, son of Zurishaddai
 ES: Al sur, junto a Rubén
 Jefe: Selumiel, hijo de Zurisadai
 59.300 hombres aptos para la guerra
+NEW: 
+
+### tribe.simeon.spoken
+NOTE: spoken, shown as subtitles
+EN: This is Simeon, beside Reuben. In the first count they had 59,300 men. Almost forty years later, when Moses and I counted again, there were only 22,200.
+ES: Esta es Simeón, junto a Rubén. En el primer censo tenían 59.300 hombres. Casi cuarenta años después, cuando Moisés y yo volvimos a contar, eran solo 22.200.
 NEW: 
 
 ### tribe.simeon.note
@@ -1830,6 +1878,12 @@ Jefe: Eliasaf, hijo de Deuel
 45.650 hombres aptos para la guerra
 NEW: 
 
+### tribe.gad.spoken
+NOTE: spoken, shown as subtitles
+EN: Gad has great herds. One day they came with Reuben to Moses and me, and asked for the grazing land east of the Jordan. They promised to cross the river first and fight beside their brothers.
+ES: Gad tiene mucho ganado. Un día vinieron con Rubén a Moisés y a mí, y pidieron las tierras de pasto al este del Jordán. Prometieron cruzar primero el río y pelear junto a sus hermanos.
+NEW: 
+
 ### tribe.gad.note
 NOTE: small note under the text
 EN: From Gad, seventh son of Jacob, first of Zilpah. The men counted were twenty and older. Camps beside Reuben on the south and closes the second division. Behind it come the Levites who carry the ark and the holy things. Later Gad asked for grazing land east of the Jordan, and promised to cross over armed and fight beside the others first. Second census, almost forty years later: 40,500 (Numbers 26:18). How the leader and the families look is our idea.
@@ -1844,6 +1898,12 @@ Leader: Elishama, son of Ammihud
 ES: Al oeste, dirige la tercera división
 Jefe: Elisama, hijo de Amiud
 40.500 hombres aptos para la guerra
+NEW: 
+
+### tribe.ephraim.spoken
+NOTE: spoken, shown as subtitles
+EN: On the west, behind the tabernacle, camps Ephraim, the tribe of Joseph’s younger son. Joshua is one of them. I stood there when Moses laid his hands on him before all the people.
+ES: Al oeste, detrás del tabernáculo, acampa Efraín, la tribu del hijo menor de José. Josué es uno de ellos. Yo estaba allí cuando Moisés puso las manos sobre él delante de todo el pueblo.
 NEW: 
 
 ### tribe.ephraim.note
@@ -1862,6 +1922,12 @@ Jefe: Gamaliel, hijo de Pedasur
 32.200 hombres aptos para la guerra
 NEW: 
 
+### tribe.manasseh.spoken
+NOTE: spoken, shown as subtitles
+EN: Manasseh was the smallest in the first count, with 32,200 men. Five sisters of this tribe, the daughters of Zelophehad, stood before Moses and me and asked for their father’s share of the land. And they received it.
+ES: Manasés fue la más pequeña en el primer censo, con 32.200 hombres. Cinco hermanas de esta tribu, las hijas de Zelofehad, se presentaron ante Moisés y ante mí y pidieron la parte de tierra de su padre. Y la recibieron.
+NEW: 
+
 ### tribe.manasseh.note
 NOTE: small note under the text
 EN: From Manasseh, firstborn of Joseph and grandson of Jacob. The men counted were twenty and older. Camps beside Ephraim on the west and marches in the third division. It had the fewest men in the first census and grew the most by the second. The five daughters of Zelophehad, who asked for land of their own and received it, were of this tribe. Second census, almost forty years later: 52,700 (Numbers 26:34). How the leader and the families look is our idea.
@@ -1876,6 +1942,12 @@ Leader: Abidan, son of Gideoni
 ES: Al oeste, junto a Efraín
 Jefe: Abidán, hijo de Gedeoni
 35.400 hombres aptos para la guerra
+NEW: 
+
+### tribe.benjamin.spoken
+NOTE: spoken, shown as subtitles
+EN: Benjamin was the youngest of Jacob’s sons. His tribe camps here on the west with Ephraim and Manasseh, the sons of his brother Joseph. All three are the family of Rachel.
+ES: Benjamín fue el menor de los hijos de Jacob. Su tribu acampa aquí, al oeste, con Efraín y Manasés, los hijos de su hermano José. Las tres son la familia de Raquel.
 NEW: 
 
 ### tribe.benjamin.note
@@ -1894,6 +1966,12 @@ Jefe: Ahiezer, hijo de Amisadai
 62.700 hombres aptos para la guerra
 NEW: 
 
+### tribe.dan.spoken
+NOTE: spoken, shown as subtitles
+EN: On the north camps Dan, with 62,700 men. Only Judah has more. When we travel, they guard the rear of the whole camp. Oholiab, who worked with Bezalel on the tabernacle, is one of them.
+ES: Al norte acampa Dan, con 62.700 hombres. Solo Judá tiene más. Cuando viajamos, ellos guardan la retaguardia de todo el campamento. Aholiab, que trabajó con Bezaleel en el tabernáculo, es uno de ellos.
+NEW: 
+
 ### tribe.dan.note
 NOTE: small note under the text
 EN: From Dan, fifth son of Jacob, first of Bilhah. The men counted were twenty and older. Camps on the north side and leads the fourth division: 157,600 men. It marches last, as the rear guard of the whole camp. Oholiab, who worked beside Bezalel on the tabernacle, was of this tribe. Second census, almost forty years later: 64,400 (Numbers 26:43). How the leader and the families look is our idea.
@@ -1908,6 +1986,12 @@ Leader: Pagiel, son of Ochran
 ES: Al norte, junto a Dan
 Jefe: Pagiel, hijo de Ocrán
 41.500 hombres aptos para la guerra
+NEW: 
+
+### tribe.asher.spoken
+NOTE: spoken, shown as subtitles
+EN: Beside Dan camps Asher, and Pagiel leads them. They had 41,500 men in the first count. When Moses and I counted again, there were 53,400.
+ES: Junto a Dan acampa Aser, y Pagiel los dirige. En el primer censo tenían 41.500 hombres. Cuando Moisés y yo volvimos a contar, eran 53.400.
 NEW: 
 
 ### tribe.asher.note
@@ -1926,6 +2010,12 @@ Jefe: Ahira, hijo de Enán
 53.400 hombres aptos para la guerra
 NEW: 
 
+### tribe.naphtali.spoken
+NOTE: spoken, shown as subtitles
+EN: Naphtali is the last to set out. Their leader Ahira was also the last of the twelve to bring his offering. Each tribe had its own day, and each brought the same gifts.
+ES: Neftalí es la última en salir. Su jefe Ahira también fue el último de los doce en traer su ofrenda. Cada tribu tuvo su día, y todas trajeron lo mismo.
+NEW: 
+
 ### tribe.naphtali.note
 NOTE: small note under the text
 EN: From Naphtali, sixth son of Jacob, second of Bilhah. The men counted were twenty and older. Camps beside Dan on the north. It is the last tribe in the line of march, so no one is left behind it. Barak, who fought beside Deborah, was of this tribe. Second census, almost forty years later: 45,400 (Numbers 26:50). How the leader and the families look is our idea.
@@ -1940,6 +2030,12 @@ Leader: Eleazar, son of Aaron
 ES: Alrededor del tabernáculo, para guardarlo y cargarlo
 Jefe: Eleazar, hijo de Aarón
 22.000 varones, no contados para la guerra
+NEW: 
+
+### tribe.levi.spoken
+NOTE: spoken, shown as subtitles
+EN: Levi is my own tribe. We were not counted for war. The Levites camp around the tabernacle and guard it. Gershon carries the curtains, Merari the boards, and Kohath the ark and the holy things. When the cloud stops, they set it all up again.
+ES: Leví es mi propia tribu. A nosotros no nos contaron para la guerra. Los levitas acampan alrededor del tabernáculo y lo guardan. Gersón carga las cortinas, Merari las tablas, y Coat el arca y las cosas santas. Cuando la nube se detiene, lo vuelven a levantar todo.
 NEW: 
 
 ### tribe.levi.note
