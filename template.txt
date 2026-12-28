@@ -575,6 +575,21 @@ EN: Settings
 ES: Ajustes
 NEW: 
 
+### app.tabs.Scene
+EN: Scene
+ES: Escena
+NEW: 
+
+### app.tabs.Sound
+EN: Sound
+ES: Sonido
+NEW: 
+
+### app.tabs.General
+EN: General
+ES: General
+NEW: 
+
 ### app.high
 EN: Picture: high
 ES: Imagen: alta
@@ -617,8 +632,8 @@ ES: Subtítulos: sí
 NEW: 
 
 ### app.enter
-EN: Start walking
-ES: Empezar
+EN: Begin journey
+ES: Comenzar el recorrido
 NEW: 
 
 ### app.stops
