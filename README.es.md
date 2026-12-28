@@ -50,7 +50,7 @@ Para seguir más tarde, abre tu archivo en tu propia copia (el fork), en la rama
 - No añadas nada al texto ni lo expliques. Si algo parece equivocado o poco claro, déjalo vacío y dínoslo en el pull request.
 - Puedes usar un programa de traducción para el primer borrador, pero lee y corrige tú cada línea, y dinos que lo usaste.
 
-**Versículos de la Biblia.** No los traduzcas tú. Cópialos de una Biblia en tu idioma que sea de dominio público, es decir, cuyos derechos de autor ya vencieron. Suele ser una antigua, como la Louis Segond de 1910 en francés o la Lutero de 1912 en alemán. La mayoría de las Biblias modernas no se pueden usar libremente. **[Nuestra lista de Biblias](BIBLES.es.md)** tiene una para muchos idiomas. Escribe su nombre y su año al principio del archivo. Los nombres de personas y de libros deben seguir esa misma Biblia. Si no encuentras ninguna, deja vacíos los versículos y dínoslo.
+**Versículos de la Biblia: solo de una Biblia de dominio público.** No los traduzcas tú. Cópialos de una Biblia en tu idioma que sea de dominio público, es decir, cuyos derechos de autor ya vencieron. No podemos aceptar versículos de ninguna otra Biblia, aunque su licencia sea libre o la editorial dé permiso. Suele ser una antigua, como la Louis Segond de 1910 en francés o la Lutero de 1912 en alemán. La mayoría de las Biblias modernas todavía tienen derechos de autor. **[Nuestra lista de Biblias](BIBLES.es.md)** tiene una para muchos idiomas. Escribe su nombre y su año al principio del archivo. Los nombres de personas y de libros deben seguir esa misma Biblia. Si no encuentras ninguna, deja vacíos los versículos y dínoslo.
 
 ## Qué pasa después
 

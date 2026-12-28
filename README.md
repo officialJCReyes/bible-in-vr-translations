@@ -50,7 +50,7 @@ To go on later, open your file in your own copy (the fork), on the branch GitHub
 - Do not add to the text or explain it. If a text seems wrong or unclear, leave it empty and tell us in the pull request.
 - You may use a translation program for a first draft, but read and correct every line yourself, and tell us that you used one.
 
-**Bible verses.** Do not translate them yourself. Copy them from a Bible in your language that is in the public domain, which means that its copyright has ended. That is usually an old one, such as Louis Segond 1910 in French or Luther 1912 in German. Most modern Bibles are not free to use. **[Our list of Bibles](BIBLES.md)** has one for many languages. Write its name and year at the top of the file. Names of people and books should follow the same Bible. If you cannot find one, leave the verses empty and tell us.
+**Bible verses: only from a public domain Bible.** Do not translate them yourself. Copy them from a Bible in your language that is in the public domain, which means that its copyright has ended. We cannot accept verses from any other Bible, even if its license is free or its publisher gives permission. That is usually an old one, such as Louis Segond 1910 in French or Luther 1912 in German. Most modern Bibles are still under copyright. **[Our list of Bibles](BIBLES.md)** has one for many languages. Write its name and year at the top of the file. Names of people and books should follow the same Bible. If you cannot find one, leave the verses empty and tell us.
 
 ## What happens next
 

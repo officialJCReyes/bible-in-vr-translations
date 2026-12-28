@@ -2,7 +2,7 @@
 
 [English](BIBLES.md) · [Volver a la guía](README.es.md)
 
-Los versículos del sitio se copian, no se traducen. Estas Biblias son de dominio público, así que su texto se puede usar libremente. Elige una para tu idioma y escribe su nombre y su año al principio de tu archivo. Los versículos que hay que copiar son de Éxodo, así que tu Biblia debe tener el Antiguo Testamento.
+Los versículos del sitio se copian, no se traducen, y **solo se pueden usar Biblias de dominio público**. Las Biblias de las tablas de abajo son de dominio público, así que su texto se puede usar libremente. Elige una para tu idioma y escribe su nombre y su año al principio de tu archivo. Los versículos que hay que copiar son de Éxodo, así que tu Biblia debe tener el Antiguo Testamento.
 
 ## Las que usa el sitio ahora
 
@@ -39,9 +39,9 @@ Estos dos idiomas ya están, por eso no aparecen en la lista de abajo.
 
 Revisamos esta lista el 27 de diciembre de 2026. Los derechos de autor cambian de un país a otro, y una edición nueva de una Biblia antigua puede tener los suyos propios. Copia de la edición que se nombra aquí, no de otra más nueva con un nombre parecido.
 
-## Se pueden usar si nombramos la fuente
+## No sirven para este sitio, aunque se dé el crédito
 
-Tienen derechos de autor, pero su licencia permite usarlas si se da el crédito. Si eliges una, dínoslo para añadirlo.
+Tienen una licencia libre, pero siguen teniendo derechos de autor, así que no las usamos. Elige una de la tabla de arriba.
 
 - **Portugués:** [Bíblia Livre](https://ebible.org/porbr2018/copyright.htm) (2018), Creative Commons Atribución 3.0 Brasil. Su portugués es moderno.
 - **Alemán:** [Schlachter 1951](https://ebible.org/deu1951/copyright.htm), Creative Commons Atribución 4.0.
