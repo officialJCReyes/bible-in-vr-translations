@@ -774,6 +774,11 @@ EN: Hand over the lamb
 ES: Entrega el cordero
 NEW: 
 
+### app.wash
+EN: Wash your hands
+ES: Lávate las manos
+NEW: 
+
 ### app.tapLamb
 EN: Tap the lamb you want to bring
 ES: Toca el cordero que quieras traer
@@ -1690,7 +1695,30 @@ ES: Este es el holocausto. Sube del altar en fuego y humo, olor suave a Jehová.
 NEW: 
 
 ==================================================
-PART 6. The raising of the tabernacle
+PART 6. Washing at the laver
+A card to read, after the visitor has washed their hands.
+==================================================
+
+### wash.title
+NOTE: title of the card
+EN: Washing at the laver
+ES: Lavarse en la fuente
+NEW: 
+
+### wash.text
+NOTE: text on the card
+EN: Aaron and his sons washed their hands and feet with water from the laver before they entered the tent or served at the altar.
+ES: Aarón y sus hijos se lavaban las manos y los pies con agua de la fuente antes de entrar en la tienda o de servir en el altar.
+NEW: 
+
+### wash.note
+NOTE: small note under the text
+EN: In Exodus the laver is for the priests. Letting you wash your hands here is our own addition.
+ES: En Éxodo la fuente es para los sacerdotes. Que tú puedas lavarte las manos aquí es un añadido nuestro.
+NEW: 
+
+==================================================
+PART 7. The raising of the tabernacle
 Spoken by Eleazar while the visitor watches the tent go up.
 ==================================================
 
@@ -1809,7 +1837,7 @@ ES: Éxodo da el orden del trabajo y Números dice quién llevaba cada parte. Qu
 NEW: 
 
 ==================================================
-PART 7. The tribes of Israel
+PART 8. The tribes of Israel
 Cards to read, and what Eleazar says meanwhile. Keep the line breaks.
 ==================================================
 
