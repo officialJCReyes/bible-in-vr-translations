@@ -498,7 +498,7 @@ NEW:
 
 ### app.ph.4
 EN: Tap the high priest to hear him, and at each place to learn about it
-ES: Toca al sumo sacerdote para escucharlo y, en cada parada, para saber más de ella
+ES: Toca al sumo sacerdote para escucharlo y, en cada lugar, para saber más de él
 NEW: 
 
 ### app.talk
@@ -839,6 +839,21 @@ NEW:
 ### app.nextTribe
 EN: Next tribe
 ES: Siguiente tribu
+NEW: 
+
+### app.more.1
+EN: More
+ES: Más
+NEW: 
+
+### app.more.2
+EN: Less
+ES: Menos
+NEW: 
+
+### app.tour
+EN: Back to the tour
+ES: Volver al recorrido
 NEW: 
 
 ### app.visit
@@ -1727,266 +1742,208 @@ Cards to read; nobody speaks them. Keep the line breaks.
 
 ### tribe.judah.text
 NOTE: text on the card
-EN: From Judah, fourth son of Jacob and Leah.
-Leader: Nahshon, son of Amminadab.
-Census: 74,600 men, twenty and older, able to go to war.
-
-Camps on the east side, toward the sunrise, and leads the first division: 186,400 men. When the cloud lifts, Judah sets out before everyone else.
-ES: Desciende de Judá, cuarto hijo de Jacob y Lea.
-Jefe: Naasón, hijo de Aminadab.
-Censo: 74.600 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa al este, hacia donde sale el sol, y dirige la primera división: 186.400 hombres. Cuando la nube se alza, Judá sale antes que todos.
+EN: East side, first on the march
+Leader: Nahshon, son of Amminadab
+74,600 men able to go to war
+ES: Al este, primera en la marcha
+Jefe: Naasón, hijo de Aminadab
+74.600 hombres aptos para la guerra
 NEW: 
 
 ### tribe.judah.note
 NOTE: small note under the text
-EN: Nahshon was the first leader to bring his offering for the altar. Bezalel, the craftsman who made the tabernacle, was of this tribe. Second census, almost forty years later: 76,500 (Numbers 26:22). How the leader and the families look is our idea.
-ES: Naasón fue el primer jefe en traer su ofrenda para el altar. Bezaleel, el artesano que hizo el tabernáculo, era de esta tribu. Segundo censo, casi cuarenta años después: 76.500 (Números 26:22). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Judah, fourth son of Jacob and Leah. The men counted were twenty and older. Camps on the east side, toward the sunrise, and leads the first division: 186,400 men. When the cloud lifts, Judah sets out before everyone else. Nahshon was the first leader to bring his offering for the altar. Bezalel, the craftsman who made the tabernacle, was of this tribe. Second census, almost forty years later: 76,500 (Numbers 26:22). How the leader and the families look is our idea.
+ES: Desciende de Judá, cuarto hijo de Jacob y Lea. Se contaron los hombres de veinte años arriba. Acampa al este, hacia donde sale el sol, y dirige la primera división: 186.400 hombres. Cuando la nube se alza, Judá sale antes que todos. Naasón fue el primer jefe en traer su ofrenda para el altar. Bezaleel, el artesano que hizo el tabernáculo, era de esta tribu. Segundo censo, casi cuarenta años después: 76.500 (Números 26:22). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.issachar.text
 NOTE: text on the card
-EN: From Issachar, ninth son of Jacob, fifth of Leah.
-Leader: Nethanel, son of Zuar.
-Census: 54,400 men, twenty and older, able to go to war.
-
-Camps beside Judah on the east and marches in the first division. Nethanel brought the second offering for the altar.
-ES: Desciende de Isacar, noveno hijo de Jacob, quinto de Lea.
-Jefe: Natanael, hijo de Zuar.
-Censo: 54.400 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Judá, al este, y marcha en la primera división. Natanael trajo la segunda ofrenda para el altar.
+EN: East side, beside Judah
+Leader: Nethanel, son of Zuar
+54,400 men able to go to war
+ES: Al este, junto a Judá
+Jefe: Natanael, hijo de Zuar
+54.400 hombres aptos para la guerra
 NEW: 
 
 ### tribe.issachar.note
 NOTE: small note under the text
-EN: In King David’s time its men were known for understanding the times. Second census, almost forty years later: 64,300 (Numbers 26:25). How the leader and the families look is our idea.
-ES: En tiempos del rey David, sus hombres eran conocidos por entender los tiempos. Segundo censo, casi cuarenta años después: 64.300 (Números 26:25). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Issachar, ninth son of Jacob, fifth of Leah. The men counted were twenty and older. Camps beside Judah on the east and marches in the first division. Nethanel brought the second offering for the altar. In King David’s time its men were known for understanding the times. Second census, almost forty years later: 64,300 (Numbers 26:25). How the leader and the families look is our idea.
+ES: Desciende de Isacar, noveno hijo de Jacob, quinto de Lea. Se contaron los hombres de veinte años arriba. Acampa junto a Judá, al este, y marcha en la primera división. Natanael trajo la segunda ofrenda para el altar. En tiempos del rey David, sus hombres eran conocidos por entender los tiempos. Segundo censo, casi cuarenta años después: 64.300 (Números 26:25). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.zebulun.text
 NOTE: text on the card
-EN: From Zebulun, tenth son of Jacob, sixth of Leah.
-Leader: Eliab, son of Helon.
-Census: 57,400 men, twenty and older, able to go to war.
-
-Camps beside Judah on the east and closes the first division. Right behind it come the Levites who carry the tent itself.
-ES: Desciende de Zabulón, décimo hijo de Jacob, sexto de Lea.
-Jefe: Eliab, hijo de Helón.
-Censo: 57.400 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Judá, al este, y cierra la primera división. Justo detrás van los levitas que cargan la tienda.
+EN: East side, beside Judah
+Leader: Eliab, son of Helon
+57,400 men able to go to war
+ES: Al este, junto a Judá
+Jefe: Eliab, hijo de Helón
+57.400 hombres aptos para la guerra
 NEW: 
 
 ### tribe.zebulun.note
 NOTE: small note under the text
-EN: Later it sent David fifty thousand soldiers who kept their ranks. Second census, almost forty years later: 60,500 (Numbers 26:27). How the leader and the families look is our idea.
-ES: Más tarde envió a David cincuenta mil soldados que no rompían filas. Segundo censo, casi cuarenta años después: 60.500 (Números 26:27). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Zebulun, tenth son of Jacob, sixth of Leah. The men counted were twenty and older. Camps beside Judah on the east and closes the first division. Right behind it come the Levites who carry the tent itself. Later it sent David fifty thousand soldiers who kept their ranks. Second census, almost forty years later: 60,500 (Numbers 26:27). How the leader and the families look is our idea.
+ES: Desciende de Zabulón, décimo hijo de Jacob, sexto de Lea. Se contaron los hombres de veinte años arriba. Acampa junto a Judá, al este, y cierra la primera división. Justo detrás van los levitas que cargan la tienda. Más tarde envió a David cincuenta mil soldados que no rompían filas. Segundo censo, casi cuarenta años después: 60.500 (Números 26:27). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.reuben.text
 NOTE: text on the card
-EN: From Reuben, firstborn of Jacob and Leah.
-Leader: Elizur, son of Shedeur.
-Census: 46,500 men, twenty and older, able to go to war.
-
-Camps on the south side and leads the second division: 151,450 men. It sets out after the Levites who carry the tent.
-ES: Desciende de Rubén, primogénito de Jacob y Lea.
-Jefe: Elisur, hijo de Sedeur.
-Censo: 46.500 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa al sur y dirige la segunda división: 151.450 hombres. Sale después de los levitas que cargan la tienda.
+EN: South side, leads the second division
+Leader: Elizur, son of Shedeur
+46,500 men able to go to war
+ES: Al sur, dirige la segunda división
+Jefe: Elisur, hijo de Sedeur
+46.500 hombres aptos para la guerra
 NEW: 
 
 ### tribe.reuben.note
 NOTE: small note under the text
-EN: Reuben was the oldest, but he lost the rights of the firstborn, and they passed to the sons of Joseph. Second census, almost forty years later: 43,730 (Numbers 26:7). How the leader and the families look is our idea.
-ES: Rubén era el mayor, pero perdió los derechos de primogénito, y pasaron a los hijos de José. Segundo censo, casi cuarenta años después: 43.730 (Números 26:7). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Reuben, firstborn of Jacob and Leah. The men counted were twenty and older. Camps on the south side and leads the second division: 151,450 men. It sets out after the Levites who carry the tent. Reuben was the oldest, but he lost the rights of the firstborn, and they passed to the sons of Joseph. Second census, almost forty years later: 43,730 (Numbers 26:7). How the leader and the families look is our idea.
+ES: Desciende de Rubén, primogénito de Jacob y Lea. Se contaron los hombres de veinte años arriba. Acampa al sur y dirige la segunda división: 151.450 hombres. Sale después de los levitas que cargan la tienda. Rubén era el mayor, pero perdió los derechos de primogénito, y pasaron a los hijos de José. Segundo censo, casi cuarenta años después: 43.730 (Números 26:7). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.simeon.text
 NOTE: text on the card
-EN: From Simeon, second son of Jacob and Leah.
-Leader: Shelumiel, son of Zurishaddai.
-Census: 59,300 men, twenty and older, able to go to war.
-
-Camps beside Reuben on the south and marches in the second division. Shelumiel brought the fifth offering for the altar.
-ES: Desciende de Simeón, segundo hijo de Jacob y Lea.
-Jefe: Selumiel, hijo de Zurisadai.
-Censo: 59.300 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Rubén, al sur, y marcha en la segunda división. Selumiel trajo la quinta ofrenda para el altar.
+EN: South side, beside Reuben
+Leader: Shelumiel, son of Zurishaddai
+59,300 men able to go to war
+ES: Al sur, junto a Rubén
+Jefe: Selumiel, hijo de Zurisadai
+59.300 hombres aptos para la guerra
 NEW: 
 
 ### tribe.simeon.note
 NOTE: small note under the text
-EN: By the second census it had lost more men than any other tribe. Second census, almost forty years later: 22,200 (Numbers 26:14). How the leader and the families look is our idea.
-ES: Para el segundo censo había perdido más hombres que ninguna otra tribu. Segundo censo, casi cuarenta años después: 22.200 (Números 26:14). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Simeon, second son of Jacob and Leah. The men counted were twenty and older. Camps beside Reuben on the south and marches in the second division. Shelumiel brought the fifth offering for the altar. By the second census it had lost more men than any other tribe. Second census, almost forty years later: 22,200 (Numbers 26:14). How the leader and the families look is our idea.
+ES: Desciende de Simeón, segundo hijo de Jacob y Lea. Se contaron los hombres de veinte años arriba. Acampa junto a Rubén, al sur, y marcha en la segunda división. Selumiel trajo la quinta ofrenda para el altar. Para el segundo censo había perdido más hombres que ninguna otra tribu. Segundo censo, casi cuarenta años después: 22.200 (Números 26:14). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.gad.text
 NOTE: text on the card
-EN: From Gad, seventh son of Jacob, first of Zilpah.
-Leader: Eliasaph, son of Deuel.
-Census: 45,650 men, twenty and older, able to go to war.
-
-Camps beside Reuben on the south and closes the second division. Behind it come the Levites who carry the ark and the holy things.
-ES: Desciende de Gad, séptimo hijo de Jacob, primero de Zilpa.
-Jefe: Eliasaf, hijo de Deuel.
-Censo: 45.650 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Rubén, al sur, y cierra la segunda división. Detrás van los levitas que cargan el arca y las cosas santas.
+EN: South side, beside Reuben
+Leader: Eliasaph, son of Deuel
+45,650 men able to go to war
+ES: Al sur, junto a Rubén
+Jefe: Eliasaf, hijo de Deuel
+45.650 hombres aptos para la guerra
 NEW: 
 
 ### tribe.gad.note
 NOTE: small note under the text
-EN: Later Gad asked for grazing land east of the Jordan, and promised to cross over armed and fight beside the others first. Second census, almost forty years later: 40,500 (Numbers 26:18). How the leader and the families look is our idea.
-ES: Más tarde Gad pidió tierras de pasto al este del Jordán, y prometió cruzar armado y pelear primero junto a los demás. Segundo censo, casi cuarenta años después: 40.500 (Números 26:18). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Gad, seventh son of Jacob, first of Zilpah. The men counted were twenty and older. Camps beside Reuben on the south and closes the second division. Behind it come the Levites who carry the ark and the holy things. Later Gad asked for grazing land east of the Jordan, and promised to cross over armed and fight beside the others first. Second census, almost forty years later: 40,500 (Numbers 26:18). How the leader and the families look is our idea.
+ES: Desciende de Gad, séptimo hijo de Jacob, primero de Zilpa. Se contaron los hombres de veinte años arriba. Acampa junto a Rubén, al sur, y cierra la segunda división. Detrás van los levitas que cargan el arca y las cosas santas. Más tarde Gad pidió tierras de pasto al este del Jordán, y prometió cruzar armado y pelear primero junto a los demás. Segundo censo, casi cuarenta años después: 40.500 (Números 26:18). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.ephraim.text
 NOTE: text on the card
-EN: From Ephraim, younger son of Joseph and grandson of Jacob.
-Leader: Elishama, son of Ammihud.
-Census: 40,500 men, twenty and older, able to go to war.
-
-Camps on the west side, behind the tabernacle, and leads the third division: 108,100 men. It follows the ark and the holy things.
-ES: Desciende de Efraín, hijo menor de José y nieto de Jacob.
-Jefe: Elisama, hijo de Amiud.
-Censo: 40.500 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa al oeste, detrás del tabernáculo, y dirige la tercera división: 108.100 hombres. Sigue al arca y las cosas santas.
+EN: West side, leads the third division
+Leader: Elishama, son of Ammihud
+40,500 men able to go to war
+ES: Al oeste, dirige la tercera división
+Jefe: Elisama, hijo de Amiud
+40.500 hombres aptos para la guerra
 NEW: 
 
 ### tribe.ephraim.note
 NOTE: small note under the text
-EN: Jacob blessed Ephraim ahead of his older brother. Joshua was of this tribe. Second census, almost forty years later: 32,500 (Numbers 26:37). How the leader and the families look is our idea.
-ES: Jacob bendijo a Efraín antes que a su hermano mayor. Josué era de esta tribu. Segundo censo, casi cuarenta años después: 32.500 (Números 26:37). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Ephraim, younger son of Joseph and grandson of Jacob. The men counted were twenty and older. Camps on the west side, behind the tabernacle, and leads the third division: 108,100 men. It follows the ark and the holy things. Jacob blessed Ephraim ahead of his older brother. Joshua was of this tribe. Second census, almost forty years later: 32,500 (Numbers 26:37). How the leader and the families look is our idea.
+ES: Desciende de Efraín, hijo menor de José y nieto de Jacob. Se contaron los hombres de veinte años arriba. Acampa al oeste, detrás del tabernáculo, y dirige la tercera división: 108.100 hombres. Sigue al arca y las cosas santas. Jacob bendijo a Efraín antes que a su hermano mayor. Josué era de esta tribu. Segundo censo, casi cuarenta años después: 32.500 (Números 26:37). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.manasseh.text
 NOTE: text on the card
-EN: From Manasseh, firstborn of Joseph and grandson of Jacob.
-Leader: Gamaliel, son of Pedahzur.
-Census: 32,200 men, twenty and older, able to go to war.
-
-Camps beside Ephraim on the west and marches in the third division.
-ES: Desciende de Manasés, primogénito de José y nieto de Jacob.
-Jefe: Gamaliel, hijo de Pedasur.
-Censo: 32.200 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Efraín, al oeste, y marcha en la tercera división.
+EN: West side, beside Ephraim
+Leader: Gamaliel, son of Pedahzur
+32,200 men able to go to war
+ES: Al oeste, junto a Efraín
+Jefe: Gamaliel, hijo de Pedasur
+32.200 hombres aptos para la guerra
 NEW: 
 
 ### tribe.manasseh.note
 NOTE: small note under the text
-EN: It had the fewest men in the first census and grew the most by the second. The five daughters of Zelophehad, who asked for land of their own and received it, were of this tribe. Second census, almost forty years later: 52,700 (Numbers 26:34). How the leader and the families look is our idea.
-ES: Tuvo menos hombres que nadie en el primer censo y fue la que más creció para el segundo. Las cinco hijas de Zelofehad, que pidieron tierra propia y la recibieron, eran de esta tribu. Segundo censo, casi cuarenta años después: 52.700 (Números 26:34). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Manasseh, firstborn of Joseph and grandson of Jacob. The men counted were twenty and older. Camps beside Ephraim on the west and marches in the third division. It had the fewest men in the first census and grew the most by the second. The five daughters of Zelophehad, who asked for land of their own and received it, were of this tribe. Second census, almost forty years later: 52,700 (Numbers 26:34). How the leader and the families look is our idea.
+ES: Desciende de Manasés, primogénito de José y nieto de Jacob. Se contaron los hombres de veinte años arriba. Acampa junto a Efraín, al oeste, y marcha en la tercera división. Tuvo menos hombres que nadie en el primer censo y fue la que más creció para el segundo. Las cinco hijas de Zelofehad, que pidieron tierra propia y la recibieron, eran de esta tribu. Segundo censo, casi cuarenta años después: 52.700 (Números 26:34). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.benjamin.text
 NOTE: text on the card
-EN: From Benjamin, youngest son of Jacob, second of Rachel.
-Leader: Abidan, son of Gideoni.
-Census: 35,400 men, twenty and older, able to go to war.
-
-Camps beside Ephraim on the west and closes the third division.
-ES: Desciende de Benjamín, hijo menor de Jacob, segundo de Raquel.
-Jefe: Abidán, hijo de Gedeoni.
-Censo: 35.400 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Efraín, al oeste, y cierra la tercera división.
+EN: West side, beside Ephraim
+Leader: Abidan, son of Gideoni
+35,400 men able to go to war
+ES: Al oeste, junto a Efraín
+Jefe: Abidán, hijo de Gedeoni
+35.400 hombres aptos para la guerra
 NEW: 
 
 ### tribe.benjamin.note
 NOTE: small note under the text
-EN: Saul, the first king of Israel, and the apostle Paul were of this tribe. Second census, almost forty years later: 45,600 (Numbers 26:41). How the leader and the families look is our idea.
-ES: Saúl, el primer rey de Israel, y el apóstol Pablo eran de esta tribu. Segundo censo, casi cuarenta años después: 45.600 (Números 26:41). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Benjamin, youngest son of Jacob, second of Rachel. The men counted were twenty and older. Camps beside Ephraim on the west and closes the third division. Saul, the first king of Israel, and the apostle Paul were of this tribe. Second census, almost forty years later: 45,600 (Numbers 26:41). How the leader and the families look is our idea.
+ES: Desciende de Benjamín, hijo menor de Jacob, segundo de Raquel. Se contaron los hombres de veinte años arriba. Acampa junto a Efraín, al oeste, y cierra la tercera división. Saúl, el primer rey de Israel, y el apóstol Pablo eran de esta tribu. Segundo censo, casi cuarenta años después: 45.600 (Números 26:41). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.dan.text
 NOTE: text on the card
-EN: From Dan, fifth son of Jacob, first of Bilhah.
-Leader: Ahiezer, son of Ammishaddai.
-Census: 62,700 men, twenty and older, able to go to war.
-
-Camps on the north side and leads the fourth division: 157,600 men. It marches last, as the rear guard of the whole camp.
-ES: Desciende de Dan, quinto hijo de Jacob, primero de Bilha.
-Jefe: Ahiezer, hijo de Amisadai.
-Censo: 62.700 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa al norte y dirige la cuarta división: 157.600 hombres. Marcha al final, como retaguardia de todo el campamento.
+EN: North side, leads the rear guard
+Leader: Ahiezer, son of Ammishaddai
+62,700 men able to go to war
+ES: Al norte, dirige la retaguardia
+Jefe: Ahiezer, hijo de Amisadai
+62.700 hombres aptos para la guerra
 NEW: 
 
 ### tribe.dan.note
 NOTE: small note under the text
-EN: Oholiab, who worked beside Bezalel on the tabernacle, was of this tribe. Second census, almost forty years later: 64,400 (Numbers 26:43). How the leader and the families look is our idea.
-ES: Aholiab, que trabajó junto a Bezaleel en el tabernáculo, era de esta tribu. Segundo censo, casi cuarenta años después: 64.400 (Números 26:43). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Dan, fifth son of Jacob, first of Bilhah. The men counted were twenty and older. Camps on the north side and leads the fourth division: 157,600 men. It marches last, as the rear guard of the whole camp. Oholiab, who worked beside Bezalel on the tabernacle, was of this tribe. Second census, almost forty years later: 64,400 (Numbers 26:43). How the leader and the families look is our idea.
+ES: Desciende de Dan, quinto hijo de Jacob, primero de Bilha. Se contaron los hombres de veinte años arriba. Acampa al norte y dirige la cuarta división: 157.600 hombres. Marcha al final, como retaguardia de todo el campamento. Aholiab, que trabajó junto a Bezaleel en el tabernáculo, era de esta tribu. Segundo censo, casi cuarenta años después: 64.400 (Números 26:43). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.asher.text
 NOTE: text on the card
-EN: From Asher, eighth son of Jacob, second of Zilpah.
-Leader: Pagiel, son of Ochran.
-Census: 41,500 men, twenty and older, able to go to war.
-
-Camps beside Dan on the north and marches in the rear guard.
-ES: Desciende de Aser, octavo hijo de Jacob, segundo de Zilpa.
-Jefe: Pagiel, hijo de Ocrán.
-Censo: 41.500 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Dan, al norte, y marcha en la retaguardia.
+EN: North side, beside Dan
+Leader: Pagiel, son of Ochran
+41,500 men able to go to war
+ES: Al norte, junto a Dan
+Jefe: Pagiel, hijo de Ocrán
+41.500 hombres aptos para la guerra
 NEW: 
 
 ### tribe.asher.note
 NOTE: small note under the text
-EN: Anna, the prophetess who spoke of the child Jesus in the temple, was of this tribe. Second census, almost forty years later: 53,400 (Numbers 26:47). How the leader and the families look is our idea.
-ES: Ana, la profetisa que habló del niño Jesús en el templo, era de esta tribu. Segundo censo, casi cuarenta años después: 53.400 (Números 26:47). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Asher, eighth son of Jacob, second of Zilpah. The men counted were twenty and older. Camps beside Dan on the north and marches in the rear guard. Anna, the prophetess who spoke of the child Jesus in the temple, was of this tribe. Second census, almost forty years later: 53,400 (Numbers 26:47). How the leader and the families look is our idea.
+ES: Desciende de Aser, octavo hijo de Jacob, segundo de Zilpa. Se contaron los hombres de veinte años arriba. Acampa junto a Dan, al norte, y marcha en la retaguardia. Ana, la profetisa que habló del niño Jesús en el templo, era de esta tribu. Segundo censo, casi cuarenta años después: 53.400 (Números 26:47). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.naphtali.text
 NOTE: text on the card
-EN: From Naphtali, sixth son of Jacob, second of Bilhah.
-Leader: Ahira, son of Enan.
-Census: 53,400 men, twenty and older, able to go to war.
-
-Camps beside Dan on the north. It is the last tribe in the line of march, so no one is left behind it.
-ES: Desciende de Neftalí, sexto hijo de Jacob, segundo de Bilha.
-Jefe: Ahira, hijo de Enán.
-Censo: 53.400 hombres de veinte años arriba, aptos para la guerra.
-
-Acampa junto a Dan, al norte. Es la última tribu en la marcha, así que nadie queda detrás de ella.
+EN: North side, last on the march
+Leader: Ahira, son of Enan
+53,400 men able to go to war
+ES: Al norte, última en la marcha
+Jefe: Ahira, hijo de Enán
+53.400 hombres aptos para la guerra
 NEW: 
 
 ### tribe.naphtali.note
 NOTE: small note under the text
-EN: Barak, who fought beside Deborah, was of this tribe. Second census, almost forty years later: 45,400 (Numbers 26:50). How the leader and the families look is our idea.
-ES: Barac, que luchó junto a Débora, era de esta tribu. Segundo censo, casi cuarenta años después: 45.400 (Números 26:50). El aspecto del jefe y de las familias es idea nuestra.
+EN: From Naphtali, sixth son of Jacob, second of Bilhah. The men counted were twenty and older. Camps beside Dan on the north. It is the last tribe in the line of march, so no one is left behind it. Barak, who fought beside Deborah, was of this tribe. Second census, almost forty years later: 45,400 (Numbers 26:50). How the leader and the families look is our idea.
+ES: Desciende de Neftalí, sexto hijo de Jacob, segundo de Bilha. Se contaron los hombres de veinte años arriba. Acampa junto a Dan, al norte. Es la última tribu en la marcha, así que nadie queda detrás de ella. Barac, que luchó junto a Débora, era de esta tribu. Segundo censo, casi cuarenta años después: 45.400 (Números 26:50). El aspecto del jefe y de las familias es idea nuestra.
 NEW: 
 
 ### tribe.levi.text
 NOTE: text on the card
-EN: From Levi, third son of Jacob and Leah.
-Leader: Eleazar, son of Aaron, over the heads of the three clans.
-Census: 22,000 males, a month and older. They are not counted for war.
-
-They camp around the tabernacle, guard it, take it down, carry it and set it up again.
-Gershon, west: the coverings and curtains.
-Kohath, south: the ark, table, lampstand and altars.
-Merari, north: the boards, pillars and bases.
-ES: Desciende de Leví, tercer hijo de Jacob y Lea.
-Jefe: Eleazar, hijo de Aarón, sobre los jefes de los tres clanes.
-Censo: 22.000 varones de un mes arriba. No se cuentan para la guerra.
-
-Acampan alrededor del tabernáculo, lo guardan, lo desarman, lo cargan y lo vuelven a levantar.
-Gersón, al oeste: las cubiertas y cortinas.
-Coat, al sur: el arca, la mesa, el candelero y los altares.
-Merari, al norte: las tablas, columnas y basas.
+EN: Around the tabernacle, to guard it and carry it
+Leader: Eleazar, son of Aaron
+22,000 males, not counted for war
+ES: Alrededor del tabernáculo, para guardarlo y cargarlo
+Jefe: Eleazar, hijo de Aarón
+22.000 varones, no contados para la guerra
 NEW: 
 
 ### tribe.levi.note
 NOTE: small note under the text
-EN: Moses, Aaron and the priests camp on the east, before the gate.
-ES: Moisés, Aarón y los sacerdotes acampan al este, delante de la puerta.
+EN: From Levi, third son of Jacob and Leah. Eleazar is over the heads of the three clans. The males counted were a month and older. The Levites take the tabernacle down, carry it and set it up again. Gershon, on the west, has the coverings and curtains; Kohath, on the south, the ark, table, lampstand and altars; Merari, on the north, the boards, pillars and bases. Moses, Aaron and the priests camp on the east, before the gate.
+ES: Desciende de Leví, tercer hijo de Jacob y Lea. Eleazar está sobre los jefes de los tres clanes. Se contaron los varones de un mes arriba. Los levitas desarman el tabernáculo, lo cargan y lo vuelven a levantar. Gersón, al oeste, tiene las cubiertas y cortinas; Coat, al sur, el arca, la mesa, el candelero y los altares; Merari, al norte, las tablas, columnas y basas. Moisés, Aarón y los sacerdotes acampan al este, delante de la puerta.
 NEW: 
