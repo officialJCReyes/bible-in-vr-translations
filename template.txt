@@ -30,8 +30,8 @@ ES: Menú
 NEW: 
 
 ### web.scenes
-EN: Scenes
-ES: Escenas
+EN: Stories
+ES: Historias
 NEW: 
 
 ### web.how
@@ -47,6 +47,11 @@ NEW:
 ### web.about
 EN: About
 ES: Quién la hace
+NEW: 
+
+### web.language
+EN: Language
+ES: Idioma
 NEW: 
 
 ### web.enterTab
@@ -90,23 +95,23 @@ ES: Esta es una primera versión y algunas cosas todavía van a cambiar.
 NEW: 
 
 ### web.scenesH
-EN: Choose a place to enter
-ES: Elige un lugar para entrar
+EN: Choose a story to visit
+ES: Elige una historia para visitar
 NEW: 
 
 ### web.all
-EN: All scenes
-ES: Todas las escenas
+EN: All stories
+ES: Todas las historias
 NEW: 
 
 ### web.waitP
-EN: This place is in preparation. It will open here when it is ready.
-ES: Este lugar está en preparación. Se abrirá aquí cuando esté listo.
+EN: This story is in preparation. It will open here when it is ready.
+ES: Esta historia está en preparación. Se abrirá aquí cuando esté lista.
 NEW: 
 
 ### web.scenesP
 EN: The tabernacle is open now. The others will open here as each one is ready.
-ES: El tabernáculo ya está abierto. Los demás se abrirán aquí a medida que estén listos.
+ES: El tabernáculo ya está abierto. Las demás se abrirán aquí a medida que estén listas.
 NEW: 
 
 ### web.teachH
@@ -120,8 +125,8 @@ ES: Cada objeto tiene una tarjeta con su pasaje bíblico. Donde la Biblia no da 
 NEW: 
 
 ### web.teachQ
-EN: In a class, open a scene on the computer that feeds your screen or projector and walk through it together. A phone works for a small group.
-ES: En una clase, abre una escena en la computadora conectada a la pantalla o al proyector y recórranla juntos. Para un grupo pequeño basta un teléfono.
+EN: In a class, open a story on the computer that feeds your screen or projector and walk through it together. A phone works for a small group.
+ES: En una clase, abre una historia en la computadora conectada a la pantalla o al proyector y recórranla juntos. Para un grupo pequeño basta un teléfono.
 NEW: 
 
 ### web.version
@@ -387,8 +392,8 @@ ES: Ir directo a un lugar
 NEW: 
 
 ### web.how.computer.4.how
-EN: Click a gold ring, or open Stops
-ES: Haz clic en un anillo dorado, o abre Paradas
+EN: Click a gold ring, or open Places
+ES: Haz clic en un anillo dorado, o abre Lugares
 NEW: 
 
 ### web.how.phone.name
@@ -407,8 +412,8 @@ ES: Arrastra en la mitad derecha
 NEW: 
 
 ### web.how.phone.3.how
-EN: Tap a gold ring, or open Stops
-ES: Toca un anillo dorado, o abre Paradas
+EN: Tap a gold ring, or open Places
+ES: Toca un anillo dorado, o abre Lugares
 NEW: 
 
 ### web.how.quest.name
@@ -467,13 +472,13 @@ ES: Gira con Q y E, camina con W A S D, y mantén Mayús para ir más rápido
 NEW: 
 
 ### app.pc.3
-EN: Click a gold ring, or open Stops, to go straight to a place
-ES: Haz clic en un anillo dorado, o abre Paradas, para ir directo a un lugar
+EN: Click a gold ring, or open Places, to go straight there. Blue with a check mark: already visited
+ES: Haz clic en un anillo dorado, o abre Lugares, para ir allí directamente. Azul con una marca: ya visitado
 NEW: 
 
 ### app.pc.4
-EN: Click the high priest to hear him. The mouse then comes free for the card: click its buttons, or press Space to pause and N for the next stop
-ES: Haz clic en el sumo sacerdote para escucharlo. El ratón queda libre para la tarjeta: usa sus botones, o pulsa Espacio para la pausa y N para la siguiente parada
+EN: Click the high priest to hear him. The mouse then comes free for the card: click its buttons, or press Space to pause and N for the next place
+ES: Haz clic en el sumo sacerdote para escucharlo. El ratón queda libre para la tarjeta: usa sus botones, o pulsa Espacio para la pausa y N para el siguiente lugar
 NEW: 
 
 ### app.ph.1
@@ -487,12 +492,12 @@ ES: Arrastra en la mitad derecha para mirar alrededor
 NEW: 
 
 ### app.ph.3
-EN: Tap a gold ring, or open Stops, to go straight to a place
-ES: Toca un anillo dorado, o abre Paradas, para ir directo a un lugar
+EN: Tap a gold ring, or open Places, to go straight there. Blue with a check mark: already visited
+ES: Toca un anillo dorado, o abre Lugares, para ir allí directamente. Azul con una marca: ya visitado
 NEW: 
 
 ### app.ph.4
-EN: Tap the high priest to hear him, and at each stop to learn about it
+EN: Tap the high priest to hear him, and at each place to learn about it
 ES: Toca al sumo sacerdote para escucharlo y, en cada parada, para saber más de ella
 NEW: 
 
@@ -599,8 +604,13 @@ ES: Empezar
 NEW: 
 
 ### app.stops
-EN: Stops
-ES: Paradas
+EN: Places
+ES: Lugares
+NEW: 
+
+### app.been
+EN: already visited
+ES: ya visitado
 NEW: 
 
 ### app.vr
@@ -666,7 +676,7 @@ ES: Anterior
 NEW: 
 
 ### app.next
-EN: Next stop
+EN: Next place
 ES: Siguiente
 NEW: 
 
@@ -796,6 +806,11 @@ EN: Press Esc to use the card with the mouse
 ES: Pulsa Esc para usar la tarjeta con el ratón
 NEW: 
 
+### app.letGo
+EN: Let the lamb go
+ES: Suelta el cordero
+NEW: 
+
 ### app.raise
 EN: Watch the tabernacle go up
 ES: Mira levantar el tabernáculo
@@ -850,6 +865,31 @@ NEW:
 ### app.compass.2
 EN: Compass: on
 ES: Brújula: sí
+NEW: 
+
+### app.letters.1
+EN: Letter keys: off
+ES: Teclas de letras: no
+NEW: 
+
+### app.letters.2
+EN: Letter keys: on
+ES: Teclas de letras: sí
+NEW: 
+
+### app.avatar.off
+EN: See yourself: off
+ES: Verte a ti: no
+NEW: 
+
+### app.avatar.man
+EN: See yourself: man
+ES: Verte a ti: hombre
+NEW: 
+
+### app.avatar.woman
+EN: See yourself: woman
+ES: Verte a ti: mujer
 NEW: 
 
 ### app.faces
@@ -1497,8 +1537,8 @@ NEW:
 
 ### lamb.flock.note
 NOTE: small note under the text
-EN: People brought an animal of their own. The small flock at the gate is our choice, so that you have one to bring.
-ES: Cada persona traía un animal suyo. El pequeño rebaño junto a la puerta es decisión nuestra, para que tengas uno que traer.
+EN: People brought an animal of their own. The small flock at the gate, its shepherd and the farmer who brings another lamb are our choice, so that you have one to bring.
+ES: Cada persona traía un animal suyo. El pequeño rebaño junto a la puerta, su pastor y el campesino que trae otro cordero son decisión nuestra, para que tengas uno que traer.
 NEW: 
 
 ### lamb.flock.led.text
