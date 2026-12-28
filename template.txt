@@ -849,6 +849,36 @@ EN: Press Esc to use the card with the mouse
 ES: Pulsa Esc para usar la tarjeta con el ratón
 NEW: 
 
+### app.wide
+EN: View in full screen
+ES: Ver en pantalla completa
+NEW: 
+
+### app.noWide
+EN: Do not offer this again
+ES: No volver a ofrecerlo
+NEW: 
+
+### app.full.1
+EN: Full screen: off
+ES: Pantalla completa: no
+NEW: 
+
+### app.full.2
+EN: Full screen: on
+ES: Pantalla completa: sí
+NEW: 
+
+### app.escHold
+EN: Esc frees the mouse. Hold Esc to leave full screen
+ES: Esc suelta el ratón. Mantén Esc para salir de pantalla completa
+NEW: 
+
+### app.escBoth
+EN: Esc frees the mouse and leaves full screen
+ES: Esc suelta el ratón y sale de pantalla completa
+NEW: 
+
 ### app.letGo
 EN: Let the lamb go
 ES: Suelta el cordero
