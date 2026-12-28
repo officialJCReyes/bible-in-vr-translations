@@ -2,7 +2,7 @@
 
 [Español](BIBLES.es.md) · [Back to the guide](README.md)
 
-The Bible verses on the site are copied, not translated. These Bibles are in the public domain, so their text may be used freely. Pick one for your language and write its name and year at the top of your file. The verses to copy are in Exodus, so your Bible needs the Old Testament.
+The Bible verses on the site are copied, not translated, and **only public domain Bibles can be used**. The Bibles in the tables below are in the public domain, so their text may be used freely. Pick one for your language and write its name and year at the top of your file. The verses to copy are in Exodus, so your Bible needs the Old Testament.
 
 ## What the site uses now
 
@@ -39,9 +39,9 @@ These two languages are done, so they are not in the list below.
 
 We checked this list on December 27, 2026. Copyright differs from country to country, and a new edition of an old Bible can have a copyright of its own. Copy from the edition named here, not from a newer one with a similar name.
 
-## Free to use if we name the source
+## Not for this site, even with credit
 
-These have a copyright, but their license lets anyone use them with credit. Tell us if you choose one, so that we can add the credit.
+These have a free license, but they are still under copyright, so we do not use them. Choose one from the table above instead.
 
 - **Portuguese:** [Bíblia Livre](https://ebible.org/porbr2018/copyright.htm) (2018), Creative Commons Attribution 3.0 Brazil. Its Portuguese is modern.
 - **German:** [Schlachter 1951](https://ebible.org/deu1951/copyright.htm), Creative Commons Attribution 4.0.
