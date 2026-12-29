@@ -970,6 +970,16 @@ EN: Letter keys: on
 ES: Teclas de letras: sí
 NEW: 
 
+### app.invert.1
+EN: Invert look: off
+ES: Invertir mirada: no
+NEW: 
+
+### app.invert.2
+EN: Invert look: on
+ES: Invertir mirada: sí
+NEW: 
+
 ### app.avatar.off
 EN: See yourself: off
 ES: Verte a ti: no
